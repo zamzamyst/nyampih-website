@@ -81,15 +81,28 @@ export default function Header() {
 
           {/* Navigation */}
           <nav className="hidden lg:flex items-center gap-6">
-            {navigationLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.path}
-                className="font-roboto text-sm font-normal text-gray-700 hover:text-green-600 transition-colors"
-              >
-                {link.name}
-              </a>
-            ))}
+            {navigationLinks.map((link) => {
+              if (link.path.startsWith("/")) {
+                return (
+                  <Link
+                    key={link.name}
+                    to={link.path}
+                    className="font-roboto text-sm font-normal text-gray-700 hover:text-green-600 transition-colors"
+                  >
+                    {link.name}
+                  </Link>
+                );
+              }
+              return (
+                <a
+                  key={link.name}
+                  href={link.path}
+                  className="font-roboto text-sm font-normal text-gray-700 hover:text-green-600 transition-colors"
+                >
+                  {link.name}
+                </a>
+              );
+            })}
           </nav>
 
           {/* CTA Button */}
