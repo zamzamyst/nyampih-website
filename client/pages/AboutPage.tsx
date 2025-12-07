@@ -29,7 +29,8 @@ export default function AboutPage() {
   const timeline = [
     {
       year: "2020",
-      description: "NYAMPIH didirikan dengan visi pengelolaan sampah berkelanjutan",
+      description:
+        "NYAMPIH didirikan dengan visi pengelolaan sampah berkelanjutan",
     },
     {
       year: "2021",
