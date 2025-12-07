@@ -57,6 +57,18 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "nyampih-green": {
+          50: "#f0fdf4",
+          100: "#e0fbee",
+          200: "#c1f7d9",
+          300: "#a1f3c5",
+          400: "#82efb1",
+          500: "#00a63e",
+          600: "#008236",
+          700: "#006b2a",
+          800: "#00541f",
+          900: "#003d14",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
