@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 const navigationLinks = [
   { name: "Beranda", path: "/" },
   { name: "Tentang Kami", path: "/tentang-kami" },
-  { name: "Layanan", path: "#" },
+  { name: "Layanan", path: "/layanan" },
   { name: "Galeri", path: "#" },
   { name: "Edukasi", path: "#" },
   { name: "Marketplace", path: "#" },
