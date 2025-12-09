@@ -8,6 +8,7 @@ import {
   Phone,
   MapPin,
 } from "lucide-react";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 export default function PickupPage() {
   const [formData, setFormData] = useState({
