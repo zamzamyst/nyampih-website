@@ -2,6 +2,7 @@ import { useParams, Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ArrowLeft, Calendar, User, Clock } from "lucide-react";
+import { ReactNode } from "react";
 
 interface Article {
   id: number;
@@ -12,7 +13,7 @@ interface Article {
   author: string;
   date: string;
   categoryColor: string;
-  content: string;
+  content: ReactNode;
 }
 
 const articles: Article[] = [
@@ -26,72 +27,104 @@ const articles: Article[] = [
     author: "Tim NYAMPIH",
     date: "10 Maret 2024",
     categoryColor: "bg-green-50 border-green-200 text-green-700",
-    content: `
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Pengenalan</h2>
-      <p className="text-gray-700 mb-6">
-        Kompos adalah hasil penguraian bahan organik yang dapat digunakan sebagai pupuk alami. Membuat kompos dari sampah dapur 
-        adalah cara yang sangat mudah dan ramah lingkungan untuk mengurangi sampah sekaligus mendapatkan pupuk berkualitas untuk tanaman Anda.
-      </p>
+    content: (
+      <div>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Pengenalan
+        </h2>
+        <p className="text-gray-700 mb-6">
+          Kompos adalah hasil penguraian bahan organik yang dapat digunakan
+          sebagai pupuk alami. Membuat kompos dari sampah dapur adalah cara yang
+          sangat mudah dan ramah lingkungan untuk mengurangi sampah sekaligus
+          mendapatkan pupuk berkualitas untuk tanaman Anda.
+        </p>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Bahan-bahan yang Dibutuhkan</h2>
-      <ul className="list-disc list-inside text-gray-700 mb-6 space-y-2">
-        <li>Sampah dapur organik (sisa makanan, kulit sayur, buah)</li>
-        <li>Daun-daun kering</li>
-        <li>Tanah atau kompos yang sudah jadi sebagai starter</li>
-        <li>Air</li>
-        <li>Wadah atau ember dengan lubang drainase</li>
-      </ul>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Bahan-bahan yang Dibutuhkan
+        </h2>
+        <ul className="list-disc list-inside text-gray-700 mb-6 space-y-2">
+          <li>Sampah dapur organik (sisa makanan, kulit sayur, buah)</li>
+          <li>Daun-daun kering</li>
+          <li>Tanah atau kompos yang sudah jadi sebagai starter</li>
+          <li>Air</li>
+          <li>Wadah atau ember dengan lubang drainase</li>
+        </ul>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Langkah-langkah Pembuatan</h2>
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">1. Siapkan Wadah</h3>
-      <p className="text-gray-700 mb-6">
-        Pilih wadah atau ember yang memiliki lubang drainase di bagian bawah. Wadah ini akan membantu mengeluarkan air berlebih 
-        dari proses penguraian.
-      </p>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Langkah-langkah Pembuatan
+        </h2>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          1. Siapkan Wadah
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Pilih wadah atau ember yang memiliki lubang drainase di bagian bawah.
+          Wadah ini akan membantu mengeluarkan air berlebih dari proses
+          penguraian.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">2. Lapisan Pertama</h3>
-      <p className="text-gray-700 mb-6">
-        Masukkan lapisan pertama berupa daun-daun kering atau rumput kering setinggi 10 cm di dasar wadah. Ini akan membantu 
-        aerasi dan mencegah bau tidak sedap.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          2. Lapisan Pertama
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Masukkan lapisan pertama berupa daun-daun kering atau rumput kering
+          setinggi 10 cm di dasar wadah. Ini akan membantu aerasi dan mencegah
+          bau tidak sedap.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">3. Masukkan Sampah Organik</h3>
-      <p className="text-gray-700 mb-6">
-        Masukkan sampah dapur organik secara merata. Potong-potong besar sampah menjadi lebih kecil untuk mempercepat proses 
-        penguraian. Hindari daging, ikan, dan produk susu karena dapat menimbulkan bau tidak sedap.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          3. Masukkan Sampah Organik
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Masukkan sampah dapur organik secara merata. Potong-potong besar
+          sampah menjadi lebih kecil untuk mempercepat proses penguraian.
+          Hindari daging, ikan, dan produk susu karena dapat menimbulkan bau
+          tidak sedap.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">4. Tambahkan Mikroorganisme</h3>
-      <p className="text-gray-700 mb-6">
-        Taburkan kompos yang sudah jadi atau tanah subur sebagai starter untuk mempercepat penguraian oleh mikroorganisme.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          4. Tambahkan Mikroorganisme
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Taburkan kompos yang sudah jadi atau tanah subur sebagai starter untuk
+          mempercepat penguraian oleh mikroorganisme.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">5. Sirami dan Aduk</h3>
-      <p className="text-gray-700 mb-6">
-        Sirami lapisan dengan air hingga lembab seperti spons yang diperas. Ulangi proses berlapis sampai wadah penuh. 
-        Aduk kompos secara berkala untuk mempercepat penguraian.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          5. Sirami dan Aduk
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Sirami lapisan dengan air hingga lembab seperti spons yang diperas.
+          Ulangi proses berlapis sampai wadah penuh. Aduk kompos secara berkala
+          untuk mempercepat penguraian.
+        </p>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Waktu Penguraian</h2>
-      <p className="text-gray-700 mb-6">
-        Proses penguraian biasanya memakan waktu 2-3 bulan tergantung dari kondisi lingkungan, kelembaban, dan ukuran bahan. 
-        Kompos siap digunakan ketika warna berubah menjadi gelap dan strukturnya halus.
-      </p>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Waktu Penguraian
+        </h2>
+        <p className="text-gray-700 mb-6">
+          Proses penguraian biasanya memakan waktu 2-3 bulan tergantung dari
+          kondisi lingkungan, kelembaban, dan ukuran bahan. Kompos siap
+          digunakan ketika warna berubah menjadi gelap dan strukturnya halus.
+        </p>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Keuntungan Membuat Kompos</h2>
-      <ul className="list-disc list-inside text-gray-700 mb-6 space-y-2">
-        <li>Mengurangi volume sampah dapur</li>
-        <li>Menghasilkan pupuk alami yang berkualitas</li>
-        <li>Menghemat biaya pembelian pupuk kimia</li>
-        <li>Ramah lingkungan dan berkelanjutan</li>
-        <li>Meningkatkan kesehatan tanaman</li>
-      </ul>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Keuntungan Membuat Kompos
+        </h2>
+        <ul className="list-disc list-inside text-gray-700 mb-6 space-y-2">
+          <li>Mengurangi volume sampah dapur</li>
+          <li>Menghasilkan pupuk alami yang berkualitas</li>
+          <li>Menghemat biaya pembelian pupuk kimia</li>
+          <li>Ramah lingkungan dan berkelanjutan</li>
+          <li>Meningkatkan kesehatan tanaman</li>
+        </ul>
 
-      <p className="text-gray-700 mb-6">
-        Dengan mengikuti langkah-langkah di atas, Anda dapat dengan mudah membuat kompos dari sampah dapur dan berkontribusi 
-        pada kelestarian lingkungan.
-      </p>
-    `,
+        <p className="text-gray-700 mb-6">
+          Dengan mengikuti langkah-langkah di atas, Anda dapat dengan mudah
+          membuat kompos dari sampah dapur dan berkontribusi pada kelestarian
+          lingkungan.
+        </p>
+      </div>
+    ),
   },
   {
     id: 2,
@@ -103,74 +136,115 @@ const articles: Article[] = [
     author: "Siti Nurhaliza",
     date: "8 Maret 2024",
     categoryColor: "bg-blue-50 border-blue-200 text-blue-700",
-    content: `
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Pentingnya Mengurangi Sampah Plastik</h2>
-      <p className="text-gray-700 mb-6">
-        Plastik adalah salah satu material yang paling sulit untuk didaur ulang dan dapat bertahan di lingkungan selama ratusan tahun. 
-        Mengurangi penggunaan plastik di rumah adalah langkah kecil yang dapat memberikan dampak besar terhadap lingkungan.
-      </p>
+    content: (
+      <div>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Pentingnya Mengurangi Sampah Plastik
+        </h2>
+        <p className="text-gray-700 mb-6">
+          Plastik adalah salah satu material yang paling sulit untuk didaur
+          ulang dan dapat bertahan di lingkungan selama ratusan tahun.
+          Mengurangi penggunaan plastik di rumah adalah langkah kecil yang
+          dapat memberikan dampak besar terhadap lingkungan.
+        </p>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">10 Tips Praktis</h2>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          10 Tips Praktis
+        </h2>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">1. Gunakan Tas Belanja Kain Daur Ulang</h3>
-      <p className="text-gray-700 mb-6">
-        Bawa tas belanja kain atau tas yang dapat digunakan kembali ke toko saat berbelanja. Ini akan mengurangi penggunaan 
-        tas plastik sekali pakai.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          1. Gunakan Tas Belanja Kain Daur Ulang
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Bawa tas belanja kain atau tas yang dapat digunakan kembali ke toko
+          saat berbelanja. Ini akan mengurangi penggunaan tas plastik sekali
+          pakai.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">2. Gunakan Botol Minum Reusable</h3>
-      <p className="text-gray-700 mb-6">
-        Ganti botol plastik sekali pakai dengan botol minum yang dapat digunakan kembali. Ini akan menghemat uang dan mengurangi 
-        sampah plastik.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          2. Gunakan Botol Minum Reusable
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Ganti botol plastik sekali pakai dengan botol minum yang dapat
+          digunakan kembali. Ini akan menghemat uang dan mengurangi sampah
+          plastik.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">3. Hindari Sedotan Plastik</h3>
-      <p className="text-gray-700 mb-6">
-        Gunakan sedotan stainless steel atau sedotan bambu sebagai pengganti sedotan plastik. Ini sangat mudah untuk dibawa 
-        dan bisa digunakan berkali-kali.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          3. Hindari Sedotan Plastik
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Gunakan sedotan stainless steel atau sedotan bambu sebagai pengganti
+          sedotan plastik. Ini sangat mudah untuk dibawa dan bisa digunakan
+          berkali-kali.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">4. Pilih Kemasan Ramah Lingkungan</h3>
-      <p className="text-gray-700 mb-6">
-        Saat berbelanja, pilih produk dengan kemasan yang ramah lingkungan seperti kemasan kertas atau kemasan yang dapat didaur ulang.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          4. Pilih Kemasan Ramah Lingkungan
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Saat berbelanja, pilih produk dengan kemasan yang ramah lingkungan
+          seperti kemasan kertas atau kemasan yang dapat didaur ulang.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">5. Gunakan Tupperware Daur Ulang</h3>
-      <p className="text-gray-700 mb-6">
-        Ganti tas plastik untuk menyimpan makanan dengan menggunakan tupperware yang dapat digunakan berkali-kali.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          5. Gunakan Tupperware Daur Ulang
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Ganti tas plastik untuk menyimpan makanan dengan menggunakan tupperware
+          yang dapat digunakan berkali-kali.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">6. Hindari Microbeads pada Produk Perawatan</h3>
-      <p className="text-gray-700 mb-6">
-        Hindari menggunakan produk perawatan yang mengandung microbeads plastik karena dapat mencemari lautan.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          6. Hindari Microbeads pada Produk Perawatan
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Hindari menggunakan produk perawatan yang mengandung microbeads
+          plastik karena dapat mencemari lautan.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">7. Gunakan Kemasan Beras dalam Jumlah Besar</h3>
-      <p className="text-gray-700 mb-6">
-        Belanja beras dan barang pokok lainnya dalam jumlah besar untuk mengurangi kemasan plastik yang digunakan.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          7. Gunakan Kemasan Beras dalam Jumlah Besar
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Belanja beras dan barang pokok lainnya dalam jumlah besar untuk
+          mengurangi kemasan plastik yang digunakan.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">8. Gunakan Sikat Gigi Bamboo</h3>
-      <p className="text-gray-700 mb-6">
-        Ganti sikat gigi plastik dengan sikat gigi berbahan bamboo yang dapat terurai secara alami.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          8. Gunakan Sikat Gigi Bamboo
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Ganti sikat gigi plastik dengan sikat gigi berbahan bamboo yang dapat
+          terurai secara alami.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">9. Hindari Barang-barang Sekali Pakai</h3>
-      <p className="text-gray-700 mb-6">
-        Hindari membeli barang-barang yang dirancang hanya untuk digunakan sekali pakai seperti pelastik wrap atau cling film.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          9. Hindari Barang-barang Sekali Pakai
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Hindari membeli barang-barang yang dirancang hanya untuk digunakan
+          sekali pakai seperti pelastik wrap atau cling film.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">10. Dukung Bisnis yang Ramah Lingkungan</h3>
-      <p className="text-gray-700 mb-6">
-        Belanja dari bisnis atau toko yang berkomitmen untuk mengurangi penggunaan plastik dan menyediakan alternatif ramah lingkungan.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          10. Dukung Bisnis yang Ramah Lingkungan
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Belanja dari bisnis atau toko yang berkomitmen untuk mengurangi
+          penggunaan plastik dan menyediakan alternatif ramah lingkungan.
+        </p>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Kesimpulan</h2>
-      <p className="text-gray-700 mb-6">
-        Mengurangi penggunaan plastik di rumah adalah investasi untuk masa depan yang lebih baik. Dengan menerapkan tips-tips di atas, 
-        Anda dapat membuat perbedaan nyata dalam melindungi lingkungan kita.
-      </p>
-    `,
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Kesimpulan
+        </h2>
+        <p className="text-gray-700 mb-6">
+          Mengurangi penggunaan plastik di rumah adalah investasi untuk masa
+          depan yang lebih baik. Dengan menerapkan tips-tips di atas, Anda dapat
+          membuat perbedaan nyata dalam melindungi lingkungan kita.
+        </p>
+      </div>
+    ),
   },
   {
     id: 3,
@@ -182,79 +256,121 @@ const articles: Article[] = [
     author: "Ahmad Wijaya",
     date: "5 Maret 2024",
     categoryColor: "bg-purple-50 border-purple-200 text-purple-700",
-    content: `
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Apa itu Pemilahan Sampah?</h2>
-      <p className="text-gray-700 mb-6">
-        Pemilahan sampah adalah proses memisahkan sampah berdasarkan jenisnya seperti organik, non-organik, dan sampah berbahaya. 
-        Proses ini adalah langkah pertama yang penting dalam manajemen sampah yang berkelanjutan.
-      </p>
+    content: (
+      <div>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Apa itu Pemilahan Sampah?
+        </h2>
+        <p className="text-gray-700 mb-6">
+          Pemilahan sampah adalah proses memisahkan sampah berdasarkan jenisnya
+          seperti organik, non-organik, dan sampah berbahaya. Proses ini adalah
+          langkah pertama yang penting dalam manajemen sampah yang berkelanjutan.
+        </p>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Jenis-jenis Sampah</h2>
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">Sampah Organik</h3>
-      <p className="text-gray-700 mb-6">
-        Sampah organik adalah sampah yang berasal dari makhluk hidup dan dapat terurai secara alami. Contohnya: sisa makanan, 
-        daun-daunan, ranting, dan kotoran hewan.
-      </p>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Jenis-jenis Sampah
+        </h2>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          Sampah Organik
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Sampah organik adalah sampah yang berasal dari makhluk hidup dan dapat
+          terurai secara alami. Contohnya: sisa makanan, daun-daunan, ranting,
+          dan kotoran hewan.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">Sampah Non-Organik</h3>
-      <p className="text-gray-700 mb-6">
-        Sampah non-organik adalah sampah yang berasal dari bahan anorganik dan sulit atau tidak bisa terurai secara alami. 
-        Contohnya: plastik, kertas, logam, dan kaca.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          Sampah Non-Organik
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Sampah non-organik adalah sampah yang berasal dari bahan anorganik dan
+          sulit atau tidak bisa terurai secara alami. Contohnya: plastik, kertas,
+          logam, dan kaca.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">Sampah Berbahaya</h3>
-      <p className="text-gray-700 mb-6">
-        Sampah berbahaya adalah sampah yang mengandung zat beracun atau berbahaya bagi lingkungan dan kesehatan manusia. 
-        Contohnya: baterai bekas, lampu neon, dan kemasan pestisida.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          Sampah Berbahaya
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Sampah berbahaya adalah sampah yang mengandung zat beracun atau
+          berbahaya bagi lingkungan dan kesehatan manusia. Contohnya: baterai
+          bekas, lampu neon, dan kemasan pestisida.
+        </p>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Manfaat Pemilahan Sampah</h2>
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">1. Mengurangi Beban TPA</h3>
-      <p className="text-gray-700 mb-6">
-        Dengan memilah sampah, volume sampah yang masuk ke Tempat Pembuangan Akhir (TPA) dapat berkurang hingga 60%. 
-        Ini memperpanjang usia TPA dan mengurangi biaya operasional.
-      </p>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Manfaat Pemilahan Sampah
+        </h2>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          1. Mengurangi Beban TPA
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Dengan memilah sampah, volume sampah yang masuk ke Tempat Pembuangan
+          Akhir (TPA) dapat berkurang hingga 60%. Ini memperpanjang usia TPA dan
+          mengurangi biaya operasional.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">2. Memudahkan Daur Ulang</h3>
-      <p className="text-gray-700 mb-6">
-        Sampah yang telah dipilah akan memudahkan proses daur ulang karena tidak tercampur dengan jenis sampah lain.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          2. Memudahkan Daur Ulang
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Sampah yang telah dipilah akan memudahkan proses daur ulang karena
+          tidak tercampur dengan jenis sampah lain.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">3. Mengurangi Pencemaran Lingkungan</h3>
-      <p className="text-gray-700 mb-6">
-        Pemilahan yang baik mencegah pencampuran sampah berbahaya dengan sampah organik, sehingga mengurangi risiko pencemaran.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          3. Mengurangi Pencemaran Lingkungan
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Pemilahan yang baik mencegah pencampuran sampah berbahaya dengan sampah
+          organik, sehingga mengurangi risiko pencemaran.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">4. Menciptakan Lapangan Kerja</h3>
-      <p className="text-gray-700 mb-6">
-        Industri daur ulang membutuhkan tenaga kerja untuk memproses sampah yang telah dipilah, menciptakan lapangan kerja baru.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          4. Menciptakan Lapangan Kerja
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Industri daur ulang membutuhkan tenaga kerja untuk memproses sampah
+          yang telah dipilah, menciptakan lapangan kerja baru.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">5. Menghemat Sumber Daya Alam</h3>
-      <p className="text-gray-700 mb-6">
-        Daur ulang mengurangi kebutuhan untuk mengekstrak bahan baku baru dari alam, sehingga menghemat sumber daya alam.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          5. Menghemat Sumber Daya Alam
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Daur ulang mengurangi kebutuhan untuk mengekstrak bahan baku baru dari
+          alam, sehingga menghemat sumber daya alam.
+        </p>
 
-      <h3 className="text-xl font-semibold text-gray-900 mb-3">6. Menurunkan Emisi Gas Rumah Kaca</h3>
-      <p className="text-gray-700 mb-6">
-        Daur ulang membutuhkan energi lebih sedikit dibandingkan dengan produksi baru, sehingga mengurangi emisi gas rumah kaca.
-      </p>
+        <h3 className="text-xl font-semibold text-gray-900 mb-3">
+          6. Menurunkan Emisi Gas Rumah Kaca
+        </h3>
+        <p className="text-gray-700 mb-6">
+          Daur ulang membutuhkan energi lebih sedikit dibandingkan dengan
+          produksi baru, sehingga mengurangi emisi gas rumah kaca.
+        </p>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Bagaimana Memulai Pemilahan Sampah?</h2>
-      <ol className="list-decimal list-inside text-gray-700 mb-6 space-y-2">
-        <li>Sediakan tempat sampah terpisah untuk setiap jenis sampah</li>
-        <li>Beri label yang jelas pada setiap tempat sampah</li>
-        <li>Edukasi keluarga tentang pentingnya pemilahan</li>
-        <li>Letakkan tempat sampah di tempat yang mudah diakses</li>
-        <li>Lakukan pemilahan secara konsisten</li>
-      </ol>
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Bagaimana Memulai Pemilahan Sampah?
+        </h2>
+        <ol className="list-decimal list-inside text-gray-700 mb-6 space-y-2">
+          <li>Sediakan tempat sampah terpisah untuk setiap jenis sampah</li>
+          <li>Beri label yang jelas pada setiap tempat sampah</li>
+          <li>Edukasi keluarga tentang pentingnya pemilahan</li>
+          <li>Letakkan tempat sampah di tempat yang mudah diakses</li>
+          <li>Lakukan pemilahan secara konsisten</li>
+        </ol>
 
-      <h2 className="text-2xl font-semibold text-gray-900 mb-4">Kesimpulan</h2>
-      <p className="text-gray-700 mb-6">
-        Pemilahan sampah adalah kunci untuk manajemen sampah yang berkelanjutan. Dengan melakukan pemilahan yang benar, 
-        kita tidak hanya membantu melindungi lingkungan tetapi juga berkontribusi pada ekonomi sirkular yang lebih sehat.
-      </p>
-    `,
+        <h2 className="text-2xl font-semibold text-gray-900 mb-4">
+          Kesimpulan
+        </h2>
+        <p className="text-gray-700 mb-6">
+          Pemilahan sampah adalah kunci untuk manajemen sampah yang berkelanjutan.
+          Dengan melakukan pemilahan yang benar, kita tidak hanya membantu
+          melindungi lingkungan tetapi juga berkontribusi pada ekonomi sirkular
+          yang lebih sehat.
+        </p>
+      </div>
+    ),
   },
 ];
 
@@ -287,6 +403,8 @@ export default function ArticleDetailPage() {
       </div>
     );
   }
+
+  const relatedArticles = articles.filter((a) => a.id !== article.id).slice(0, 2);
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
@@ -369,87 +487,18 @@ export default function ArticleDetailPage() {
 
       {/* Article Content */}
       <div className="flex-1 px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-3xl prose prose-sm max-w-none text-gray-700">
-          {article.content.split("\n").map((paragraph, index) => {
-            if (paragraph.startsWith("<h2")) {
-              const titleMatch = paragraph.match(/>(.+?)<\/h2>/);
-              const title = titleMatch ? titleMatch[1] : "";
-              return (
-                <h2
-                  key={index}
-                  className="text-2xl font-semibold text-gray-900 mb-4 mt-8"
-                >
-                  {title}
-                </h2>
-              );
-            }
-            if (paragraph.startsWith("<h3")) {
-              const titleMatch = paragraph.match(/>(.+?)<\/h3>/);
-              const title = titleMatch ? titleMatch[1] : "";
-              return (
-                <h3
-                  key={index}
-                  className="text-xl font-semibold text-gray-900 mb-3 mt-6"
-                >
-                  {title}
-                </h3>
-              );
-            }
-            if (paragraph.startsWith("<p")) {
-              const textMatch = paragraph.match(/>(.+?)<\/p>/);
-              const text = textMatch ? textMatch[1] : "";
-              return (
-                <p key={index} className="text-gray-700 mb-6 leading-relaxed">
-                  {text}
-                </p>
-              );
-            }
-            if (paragraph.startsWith("<ul")) {
-              const itemsMatch = paragraph.match(/<li>(.+?)<\/li>/g);
-              if (itemsMatch) {
-                return (
-                  <ul
-                    key={index}
-                    className="list-disc list-inside text-gray-700 mb-6 space-y-2"
-                  >
-                    {itemsMatch.map((item, i) => {
-                      const text = item.replace(/<li>|<\/li>/g, "");
-                      return <li key={i}>{text}</li>;
-                    })}
-                  </ul>
-                );
-              }
-            }
-            if (paragraph.startsWith("<ol")) {
-              const itemsMatch = paragraph.match(/<li>(.+?)<\/li>/g);
-              if (itemsMatch) {
-                return (
-                  <ol
-                    key={index}
-                    className="list-decimal list-inside text-gray-700 mb-6 space-y-2"
-                  >
-                    {itemsMatch.map((item, i) => {
-                      const text = item.replace(/<li>|<\/li>/g, "");
-                      return <li key={i}>{text}</li>;
-                    })}
-                  </ol>
-                );
-              }
-            }
-            return null;
-          })}
+        <div className="mx-auto max-w-3xl leading-relaxed">
+          {article.content}
         </div>
 
         {/* Related Articles Section */}
-        <div className="mx-auto max-w-3xl mt-16 border-t border-gray-200 pt-12">
-          <h2 className="text-2xl font-semibold text-gray-900 mb-8">
-            Artikel Terkait
-          </h2>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {articles
-              .filter((a) => a.id !== article.id)
-              .slice(0, 2)
-              .map((relatedArticle) => (
+        {relatedArticles.length > 0 && (
+          <div className="mx-auto max-w-3xl mt-16 border-t border-gray-200 pt-12">
+            <h2 className="text-2xl font-semibold text-gray-900 mb-8">
+              Artikel Terkait
+            </h2>
+            <div className="grid gap-6 sm:grid-cols-2">
+              {relatedArticles.map((relatedArticle) => (
                 <Link
                   key={relatedArticle.id}
                   to={`/edukasi/${relatedArticle.id}`}
@@ -486,8 +535,9 @@ export default function ArticleDetailPage() {
                   </div>
                 </Link>
               ))}
+            </div>
           </div>
-        </div>
+        )}
       </div>
 
       <Footer />
