@@ -117,9 +117,12 @@ export default function Header() {
           </nav>
 
           {/* CTA Button */}
-          <button className="hidden md:inline-flex items-center justify-center gap-2 rounded-md bg-green-600 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors">
+          <Link
+            to="/pickup"
+            className="hidden md:inline-flex items-center justify-center gap-2 rounded-md bg-green-600 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors"
+          >
             Jadwalkan Pickup
-          </button>
+          </Link>
 
           {/* Mobile Menu Button */}
           <button
@@ -178,9 +181,13 @@ export default function Header() {
                 </a>
               );
             })}
-            <button className="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-md bg-green-600 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors">
+            <Link
+              to="/pickup"
+              onClick={handleNavClick}
+              className="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-md bg-green-600 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors"
+            >
               Jadwalkan Pickup
-            </button>
+            </Link>
           </nav>
         )}
       </div>
