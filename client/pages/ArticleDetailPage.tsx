@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ArrowLeft, Calendar, User, Clock } from "lucide-react";
 import { ReactNode } from "react";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 interface Article {
   id: number;
