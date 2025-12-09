@@ -11,6 +11,7 @@ interface SelectedPackage {
 }
 
 export default function ServicesPage() {
+  usePageTitle("Layanan");
   const [activeTab, setActiveTab] = useState(0);
   const [selectedPackage, setSelectedPackage] =
     useState<SelectedPackage | null>(null);
