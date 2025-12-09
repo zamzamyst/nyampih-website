@@ -85,7 +85,10 @@ export default function Index() {
 
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <button className="inline-flex items-center justify-center gap-2 rounded-md bg-green-600 px-6 py-3 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors">
+                <Link
+                  to="/pickup"
+                  className="inline-flex items-center justify-center gap-2 rounded-md bg-green-600 px-6 py-3 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors"
+                >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                     <path
                       d="M5.3335 1.3335V4.00016"
@@ -117,8 +120,11 @@ export default function Index() {
                     />
                   </svg>
                   Jadwalkan Pickup Sekarang
-                </button>
-                <button className="inline-flex items-center justify-center gap-2 rounded-md border border-green-600 px-6 py-3 font-roboto text-sm font-medium text-green-600 hover:bg-green-50 transition-colors">
+                </Link>
+                <Link
+                  to="/layanan"
+                  className="inline-flex items-center justify-center gap-2 rounded-md border border-green-600 px-6 py-3 font-roboto text-sm font-medium text-green-600 hover:bg-green-50 transition-colors"
+                >
                   Pelajari Layanan Kami
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                     <path
@@ -136,7 +142,7 @@ export default function Index() {
                       strokeLinejoin="round"
                     />
                   </svg>
-                </button>
+                </Link>
               </div>
             </div>
 
