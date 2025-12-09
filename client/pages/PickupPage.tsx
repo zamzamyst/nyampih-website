@@ -1,7 +1,13 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { useState } from "react";
-import { CheckCircle2, Clock, MessageCircle, Phone, MapPin } from "lucide-react";
+import {
+  CheckCircle2,
+  Clock,
+  MessageCircle,
+  Phone,
+  MapPin,
+} from "lucide-react";
 
 export default function PickupPage() {
   const [formData, setFormData] = useState({
@@ -26,7 +32,7 @@ export default function PickupPage() {
   ];
 
   const handleInputChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
@@ -383,7 +389,9 @@ export default function PickupPage() {
                         Jadwal & Detail
                       </h3>
                     </div>
-                    <p className="text-gray-600">Pilih waktu pickup yang sesuai</p>
+                    <p className="text-gray-600">
+                      Pilih waktu pickup yang sesuai
+                    </p>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
@@ -484,7 +492,9 @@ export default function PickupPage() {
                 </h3>
                 <div className="space-y-4">
                   <div>
-                    <p className="text-xs text-green-700 font-medium">Tanggal</p>
+                    <p className="text-xs text-green-700 font-medium">
+                      Tanggal
+                    </p>
                     <p className="text-base text-green-900">
                       {formData.pickupDate || "-"}
                     </p>

@@ -33,7 +33,8 @@ export default function PartnershipPage() {
       id: 2,
       icon: "🎓",
       title: "Educational Partnership",
-      description: "Kolaborasi program edukasi lingkungan untuk institusi pendidikan",
+      description:
+        "Kolaborasi program edukasi lingkungan untuk institusi pendidikan",
       features: [
         "Workshop dan seminar lingkungan",
         "Modul pembelajaran interaktif",
@@ -66,7 +67,8 @@ export default function PartnershipPage() {
     },
     {
       title: "Brand Enhancement",
-      description: "Meningkatkan citra perusahaan sebagai organisasi peduli lingkungan",
+      description:
+        "Meningkatkan citra perusahaan sebagai organisasi peduli lingkungan",
       icon: "🏢",
     },
     {
@@ -93,7 +95,9 @@ export default function PartnershipPage() {
   ];
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
+    >,
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
@@ -148,8 +152,8 @@ export default function PartnershipPage() {
             Berkolaborasi untuk Masa Depan Hijau
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-gray-600">
-            Mari bergabung dengan NYAMPIH dalam menciptakan dampak positif
-            untuk lingkungan melalui program kemitraan strategis
+            Mari bergabung dengan NYAMPIH dalam menciptakan dampak positif untuk
+            lingkungan melalui program kemitraan strategis
           </p>
         </div>
       </div>
