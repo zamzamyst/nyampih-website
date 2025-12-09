@@ -13,6 +13,7 @@ import GalleryPage from "./pages/GalleryPage";
 import EducationPage from "./pages/EducationPage";
 import ArticleDetailPage from "./pages/ArticleDetailPage";
 import MarketplacePage from "./pages/MarketplacePage";
+import ImpactPage from "./pages/ImpactPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
