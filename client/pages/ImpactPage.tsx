@@ -151,7 +151,9 @@ export default function ImpactPage() {
               Beranda
             </Link>
             <span className="text-gray-400">/</span>
-            <span className="text-gray-900 font-medium">Impact & Komunitas</span>
+            <span className="text-gray-900 font-medium">
+              Impact & Komunitas
+            </span>
           </div>
         </div>
       </div>
@@ -238,10 +240,14 @@ export default function ImpactPage() {
                   <p className="mb-2 text-center text-sm text-gray-600">
                     {item.label}
                   </p>
-                  <p className={`mb-1 text-center text-2xl font-bold ${item.color}`}>
+                  <p
+                    className={`mb-1 text-center text-2xl font-bold ${item.color}`}
+                  >
                     {item.number}
                   </p>
-                  <p className="text-center text-sm text-gray-700">{item.unit}</p>
+                  <p className="text-center text-sm text-gray-700">
+                    {item.unit}
+                  </p>
                 </div>
               ))}
             </div>
@@ -288,7 +294,9 @@ export default function ImpactPage() {
                   <p className="text-sm text-gray-700">
                     <span className="text-xs text-gray-600">Impact:</span>
                   </p>
-                  <p className="font-semibold text-green-600">{partner.impact}</p>
+                  <p className="font-semibold text-green-600">
+                    {partner.impact}
+                  </p>
                 </div>
               </div>
             ))}

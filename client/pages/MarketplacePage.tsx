@@ -87,7 +87,13 @@ const products: Product[] = [
   },
 ];
 
-const categories = ["Semua Produk", "Kompos & Pupuk", "Maggot BSF", "Furniture Daur Ulang", "Kerajinan"];
+const categories = [
+  "Semua Produk",
+  "Kompos & Pupuk",
+  "Maggot BSF",
+  "Furniture Daur Ulang",
+  "Kerajinan",
+];
 
 const BuyProductModal = ({
   isOpen,
@@ -108,7 +114,7 @@ const BuyProductModal = ({
   });
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
@@ -131,8 +137,12 @@ const BuyProductModal = ({
         {/* Header */}
         <div className="border-b border-gray-200 p-4 flex items-start justify-between flex-shrink-0">
           <div>
-            <h2 className="text-base font-semibold text-gray-900">Beli Produk</h2>
-            <p className="text-xs text-gray-600 mt-0.5">Masukkan detail pembelian Anda</p>
+            <h2 className="text-base font-semibold text-gray-900">
+              Beli Produk
+            </h2>
+            <p className="text-xs text-gray-600 mt-0.5">
+              Masukkan detail pembelian Anda
+            </p>
           </div>
           <button
             onClick={onClose}
@@ -175,15 +185,25 @@ const BuyProductModal = ({
                   >
                     {product.category}
                   </span>
-                  <span className={`inline-block rounded-full px-2 py-0.5 text-xs font-medium ${product.status === "Tersedia" ? "bg-green-100 text-green-700" : "bg-yellow-100 text-yellow-700"}`}>
+                  <span
+                    className={`inline-block rounded-full px-2 py-0.5 text-xs font-medium ${product.status === "Tersedia" ? "bg-green-100 text-green-700" : "bg-yellow-100 text-yellow-700"}`}
+                  >
                     {product.status}
                   </span>
                 </div>
-                <h3 className="font-semibold text-gray-900 text-sm">{product.name}</h3>
-                <p className="text-xs text-gray-600 mt-1 line-clamp-2">{product.description}</p>
+                <h3 className="font-semibold text-gray-900 text-sm">
+                  {product.name}
+                </h3>
+                <p className="text-xs text-gray-600 mt-1 line-clamp-2">
+                  {product.description}
+                </p>
                 <div className="mt-2">
-                  <p className="text-lg font-semibold text-green-600">Rp {product.price.toLocaleString("id-ID")}</p>
-                  {product.unit && <p className="text-xs text-gray-600">{product.unit}</p>}
+                  <p className="text-lg font-semibold text-green-600">
+                    Rp {product.price.toLocaleString("id-ID")}
+                  </p>
+                  {product.unit && (
+                    <p className="text-xs text-gray-600">{product.unit}</p>
+                  )}
                 </div>
               </div>
             </div>
@@ -192,7 +212,9 @@ const BuyProductModal = ({
           {/* Form Fields */}
           <div className="p-4 space-y-3">
             <div>
-              <label className="text-xs font-medium text-gray-700 block mb-1">Jumlah</label>
+              <label className="text-xs font-medium text-gray-700 block mb-1">
+                Jumlah
+              </label>
               <input
                 type="number"
                 name="quantity"
@@ -204,7 +226,9 @@ const BuyProductModal = ({
             </div>
 
             <div>
-              <label className="text-xs font-medium text-gray-700 block mb-1">Nama</label>
+              <label className="text-xs font-medium text-gray-700 block mb-1">
+                Nama
+              </label>
               <input
                 type="text"
                 name="name"
@@ -215,7 +239,9 @@ const BuyProductModal = ({
             </div>
 
             <div>
-              <label className="text-xs font-medium text-gray-700 block mb-1">Telepon</label>
+              <label className="text-xs font-medium text-gray-700 block mb-1">
+                Telepon
+              </label>
               <input
                 type="tel"
                 name="phone"
@@ -226,7 +252,9 @@ const BuyProductModal = ({
             </div>
 
             <div>
-              <label className="text-xs font-medium text-gray-700 block mb-1">Email</label>
+              <label className="text-xs font-medium text-gray-700 block mb-1">
+                Email
+              </label>
               <input
                 type="email"
                 name="email"
@@ -237,7 +265,9 @@ const BuyProductModal = ({
             </div>
 
             <div>
-              <label className="text-xs font-medium text-gray-700 block mb-1">Alamat</label>
+              <label className="text-xs font-medium text-gray-700 block mb-1">
+                Alamat
+              </label>
               <textarea
                 name="address"
                 value={formData.address}
@@ -248,7 +278,9 @@ const BuyProductModal = ({
             </div>
 
             <div>
-              <label className="text-xs font-medium text-gray-700 block mb-1">Catatan</label>
+              <label className="text-xs font-medium text-gray-700 block mb-1">
+                Catatan
+              </label>
               <textarea
                 name="notes"
                 value={formData.notes}
@@ -298,8 +330,12 @@ const ProductDetailModal = ({
         {/* Header */}
         <div className="border-b border-gray-200 p-4 flex items-start justify-between flex-shrink-0">
           <div>
-            <h2 className="text-base font-semibold text-gray-900">Detail Produk</h2>
-            <p className="text-xs text-gray-600 mt-0.5">Informasi lebih lanjut tentang produk yang Anda pilih</p>
+            <h2 className="text-base font-semibold text-gray-900">
+              Detail Produk
+            </h2>
+            <p className="text-xs text-gray-600 mt-0.5">
+              Informasi lebih lanjut tentang produk yang Anda pilih
+            </p>
           </div>
           <button
             onClick={onClose}
@@ -343,11 +379,19 @@ const ProductDetailModal = ({
                     {product.category}
                   </span>
                 </div>
-                <h3 className="text-sm font-semibold text-gray-900 mb-1">{product.name}</h3>
-                <p className="text-xs text-gray-600 mb-3 line-clamp-3">{product.description}</p>
+                <h3 className="text-sm font-semibold text-gray-900 mb-1">
+                  {product.name}
+                </h3>
+                <p className="text-xs text-gray-600 mb-3 line-clamp-3">
+                  {product.description}
+                </p>
                 <div className="mb-4">
-                  <p className="text-xl font-semibold text-green-600">Rp {product.price.toLocaleString("id-ID")}</p>
-                  {product.unit && <p className="text-xs text-gray-600">{product.unit}</p>}
+                  <p className="text-xl font-semibold text-green-600">
+                    Rp {product.price.toLocaleString("id-ID")}
+                  </p>
+                  {product.unit && (
+                    <p className="text-xs text-gray-600">{product.unit}</p>
+                  )}
                 </div>
                 <button className="w-full bg-green-600 text-white py-2 px-3 rounded-lg hover:bg-green-700 font-medium flex items-center justify-center gap-2 text-sm">
                   <ShoppingCart className="h-4 w-4" />
@@ -416,14 +460,16 @@ export default function MarketplacePage() {
       <div className="border-b border-gray-200 bg-white px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl text-center">
           <div className="mb-4 inline-block rounded-full border border-green-200 bg-green-50 px-4 py-2">
-            <span className="text-sm font-medium text-green-700">Marketplace</span>
+            <span className="text-sm font-medium text-green-700">
+              Marketplace
+            </span>
           </div>
           <h1 className="mb-4 text-2xl font-semibold text-gray-900 sm:text-3xl">
             Produk Hasil Daur Ulang
           </h1>
           <p className="text-lg text-gray-600">
-            Belanja produk ramah lingkungan hasil daur ulang sampah - dari kompos, maggot, hingga furniture dan
-            kerajinan unik
+            Belanja produk ramah lingkungan hasil daur ulang sampah - dari
+            kompos, maggot, hingga furniture dan kerajinan unik
           </p>
         </div>
       </div>
@@ -582,7 +628,9 @@ export default function MarketplacePage() {
                   />
                 </svg>
               </div>
-              <h3 className="font-semibold text-gray-900 mb-2">Produk Berkualitas</h3>
+              <h3 className="font-semibold text-gray-900 mb-2">
+                Produk Berkualitas
+              </h3>
               <p className="text-sm text-gray-600">
                 Semua produk melalui kontrol kualitas ketat
               </p>
@@ -604,7 +652,9 @@ export default function MarketplacePage() {
                   />
                 </svg>
               </div>
-              <h3 className="font-semibold text-gray-900 mb-2">Ramah Lingkungan</h3>
+              <h3 className="font-semibold text-gray-900 mb-2">
+                Ramah Lingkungan
+              </h3>
               <p className="text-sm text-gray-600">
                 Produk dari hasil daur ulang sampah
               </p>
@@ -626,7 +676,9 @@ export default function MarketplacePage() {
                   />
                 </svg>
               </div>
-              <h3 className="font-semibold text-gray-900 mb-2">Harga Terjangkau</h3>
+              <h3 className="font-semibold text-gray-900 mb-2">
+                Harga Terjangkau
+              </h3>
               <p className="text-sm text-gray-600">
                 Harga kompetitif dengan kualitas terbaik
               </p>
