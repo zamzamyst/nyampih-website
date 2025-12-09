@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Link } from "react-router-dom";
 
 export default function Index() {
   const stats = [
@@ -243,7 +244,10 @@ export default function Index() {
               NYAMPIH untuk pengelolaan sampah yang lebih baik
             </p>
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <button className="inline-flex items-center justify-center gap-2 rounded-md bg-white px-6 py-3 font-roboto text-sm font-medium text-green-600 hover:bg-gray-100 transition-colors">
+              <Link
+                to="/pickup"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-white px-6 py-3 font-roboto text-sm font-medium text-green-600 hover:bg-gray-100 transition-colors"
+              >
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path
                     d="M5.3335 1.3335V4.00016"
@@ -275,10 +279,13 @@ export default function Index() {
                   />
                 </svg>
                 Jadwalkan Pickup
-              </button>
-              <button className="inline-flex items-center justify-center gap-2 rounded-md border border-white px-6 py-3 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors">
+              </Link>
+              <Link
+                to="/kontak"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-white px-6 py-3 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors"
+              >
                 Hubungi Kami
-              </button>
+              </Link>
             </div>
           </div>
         </div>
