@@ -225,7 +225,9 @@ export default function ServicesPage() {
             </div>
 
             {/* Service Card */}
-            {services.map((service) => (
+            {services
+              .filter((service) => service.id === activeTab)
+              .map((service) => (
               <div
                 key={service.id}
                 className="rounded-lg border-2 border-gray-200"
