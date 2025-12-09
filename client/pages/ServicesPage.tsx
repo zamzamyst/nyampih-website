@@ -228,107 +228,107 @@ export default function ServicesPage() {
             {services
               .filter((service) => service.id === activeTab)
               .map((service) => (
-              <div
-                key={service.id}
-                className="rounded-lg border-2 border-gray-200"
-              >
-                {/* Card Header */}
-                <div className="border-b border-gray-200 p-6">
-                  <div className="flex flex-col gap-4">
-                    <div className="flex h-16 w-16 items-center justify-center rounded-lg bg-green-600">
-                      <span className="text-2xl">{service.icon}</span>
-                    </div>
-                    <div>
-                      <h2 className="font-roboto text-2xl font-normal text-gray-900">
-                        {service.title}
-                      </h2>
-                      <p className="font-roboto mt-2 text-base font-normal text-gray-700">
-                        {service.description}
-                      </p>
+                <div
+                  key={service.id}
+                  className="rounded-lg border-2 border-gray-200"
+                >
+                  {/* Card Header */}
+                  <div className="border-b border-gray-200 p-6">
+                    <div className="flex flex-col gap-4">
+                      <div className="flex h-16 w-16 items-center justify-center rounded-lg bg-green-600">
+                        <span className="text-2xl">{service.icon}</span>
+                      </div>
+                      <div>
+                        <h2 className="font-roboto text-2xl font-normal text-gray-900">
+                          {service.title}
+                        </h2>
+                        <p className="font-roboto mt-2 text-base font-normal text-gray-700">
+                          {service.description}
+                        </p>
+                      </div>
                     </div>
                   </div>
-                </div>
 
-                {/* Card Content */}
-                <div className="p-6">
-                  <div className="grid gap-6 lg:grid-cols-2">
-                    {/* Features */}
-                    <div>
-                      <h3 className="font-roboto mb-4 text-lg font-normal text-gray-900">
-                        Fitur Layanan:
-                      </h3>
-                      <ul className="space-y-3">
-                        {service.features.map((feature, idx) => (
-                          <li key={idx} className="flex items-start gap-3">
-                            <svg
-                              width="20"
-                              height="20"
-                              viewBox="0 0 20 20"
-                              fill="none"
-                              className="mt-1 flex-shrink-0"
-                            >
-                              <path
-                                d="M18.1673 8.33332C18.5479 10.2011 18.2767 12.1428 17.3989 13.8348C16.5211 15.5268 15.0897 16.8667 13.3436 17.6311C11.5975 18.3955 9.64203 18.5381 7.80342 18.0353C5.96482 17.5325 4.35417 16.4145 3.24007 14.8678C2.12597 13.3212 1.57577 11.4394 1.68123 9.53615C1.78668 7.63294 2.5414 5.8234 3.81955 4.4093C5.09769 2.9952 6.82199 2.06202 8.70489 1.76537C10.5878 1.46872 12.5155 1.82654 14.1665 2.77916"
-                                stroke="#00A63E"
-                                strokeWidth="1.66667"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                              />
-                              <path
-                                d="M7.5 9.16665L10 11.6666L18.3333 3.33331"
-                                stroke="#00A63E"
-                                strokeWidth="1.66667"
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                              />
-                            </svg>
-                            <span className="font-roboto text-base font-normal text-gray-700">
-                              {feature}
-                            </span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
+                  {/* Card Content */}
+                  <div className="p-6">
+                    <div className="grid gap-6 lg:grid-cols-2">
+                      {/* Features */}
+                      <div>
+                        <h3 className="font-roboto mb-4 text-lg font-normal text-gray-900">
+                          Fitur Layanan:
+                        </h3>
+                        <ul className="space-y-3">
+                          {service.features.map((feature, idx) => (
+                            <li key={idx} className="flex items-start gap-3">
+                              <svg
+                                width="20"
+                                height="20"
+                                viewBox="0 0 20 20"
+                                fill="none"
+                                className="mt-1 flex-shrink-0"
+                              >
+                                <path
+                                  d="M18.1673 8.33332C18.5479 10.2011 18.2767 12.1428 17.3989 13.8348C16.5211 15.5268 15.0897 16.8667 13.3436 17.6311C11.5975 18.3955 9.64203 18.5381 7.80342 18.0353C5.96482 17.5325 4.35417 16.4145 3.24007 14.8678C2.12597 13.3212 1.57577 11.4394 1.68123 9.53615C1.78668 7.63294 2.5414 5.8234 3.81955 4.4093C5.09769 2.9952 6.82199 2.06202 8.70489 1.76537C10.5878 1.46872 12.5155 1.82654 14.1665 2.77916"
+                                  stroke="#00A63E"
+                                  strokeWidth="1.66667"
+                                  strokeLinecap="round"
+                                  strokeLinejoin="round"
+                                />
+                                <path
+                                  d="M7.5 9.16665L10 11.6666L18.3333 3.33331"
+                                  stroke="#00A63E"
+                                  strokeWidth="1.66667"
+                                  strokeLinecap="round"
+                                  strokeLinejoin="round"
+                                />
+                              </svg>
+                              <span className="font-roboto text-base font-normal text-gray-700">
+                                {feature}
+                              </span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
 
-                    {/* Process Steps */}
-                    <div className="rounded-lg border border-gray-200 p-4">
-                      <h3 className="font-roboto mb-4 text-lg font-normal text-gray-900">
-                        Visualisasi Proses:
-                      </h3>
-                      <div className="space-y-4">
-                        {service.processSteps.map((step) => (
-                          <div
-                            key={step.step}
-                            className="flex items-center gap-3"
-                          >
+                      {/* Process Steps */}
+                      <div className="rounded-lg border border-gray-200 p-4">
+                        <h3 className="font-roboto mb-4 text-lg font-normal text-gray-900">
+                          Visualisasi Proses:
+                        </h3>
+                        <div className="space-y-4">
+                          {service.processSteps.map((step) => (
                             <div
-                              className={`flex h-10 w-10 items-center justify-center rounded-full ${
-                                step.completed
-                                  ? "bg-green-600"
-                                  : "bg-white border border-gray-300"
-                              }`}
+                              key={step.step}
+                              className="flex items-center gap-3"
                             >
-                              <span
-                                className={`font-roboto font-medium ${
+                              <div
+                                className={`flex h-10 w-10 items-center justify-center rounded-full ${
                                   step.completed
-                                    ? "text-white"
-                                    : "text-green-700"
+                                    ? "bg-green-600"
+                                    : "bg-white border border-gray-300"
                                 }`}
                               >
-                                {step.completed ? "✓" : step.step}
+                                <span
+                                  className={`font-roboto font-medium ${
+                                    step.completed
+                                      ? "text-white"
+                                      : "text-green-700"
+                                  }`}
+                                >
+                                  {step.completed ? "✓" : step.step}
+                                </span>
+                              </div>
+                              <span className="font-roboto text-base font-normal text-gray-700">
+                                {step.name}
                               </span>
                             </div>
-                            <span className="font-roboto text-base font-normal text-gray-700">
-                              {step.name}
-                            </span>
-                          </div>
-                        ))}
+                          ))}
+                        </div>
                       </div>
                     </div>
                   </div>
                 </div>
-              </div>
-            ))}
+              ))}
           </div>
         </div>
       </section>
