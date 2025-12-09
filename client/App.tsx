@@ -10,6 +10,7 @@ import Index from "./pages/Index";
 import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
 import GalleryPage from "./pages/GalleryPage";
+import EducationPage from "./pages/EducationPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -25,6 +26,7 @@ const App = () => (
           <Route path="/tentang-kami" element={<AboutPage />} />
           <Route path="/layanan" element={<ServicesPage />} />
           <Route path="/galeri" element={<GalleryPage />} />
+          <Route path="/edukasi" element={<EducationPage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
