@@ -3,8 +3,10 @@ import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
 import { CheckCircle2, Send } from "lucide-react";
 import { useState } from "react";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 export default function PartnershipPage() {
+  usePageTitle("Partnership");
   const [formData, setFormData] = useState({
     companyName: "",
     contactPerson: "",

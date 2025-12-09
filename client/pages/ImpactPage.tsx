@@ -9,8 +9,10 @@ import {
   Award,
   BarChart3,
 } from "lucide-react";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 export default function ImpactPage() {
+  usePageTitle("Impact");
   const impactStats = [
     {
       icon: Recycle,

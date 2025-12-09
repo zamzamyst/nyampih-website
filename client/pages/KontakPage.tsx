@@ -2,8 +2,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { useState } from "react";
 import { Send, Phone, MessageCircle, Mail, MapPin, Clock } from "lucide-react";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 export default function KontakPage() {
+  usePageTitle("Kontak");
   const [formData, setFormData] = useState({
     fullName: "",
     phone: "",
