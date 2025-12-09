@@ -5,7 +5,7 @@ const navigationLinks = [
   { name: "Beranda", path: "/" },
   { name: "Tentang Kami", path: "/tentang-kami" },
   { name: "Layanan", path: "/layanan" },
-  { name: "Galeri", path: "#" },
+  { name: "Galeri", path: "/galeri" },
   { name: "Edukasi", path: "#" },
   { name: "Marketplace", path: "#" },
   { name: "Impact", path: "#" },
