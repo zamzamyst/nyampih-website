@@ -28,6 +28,7 @@ const App = () => (
           <Route path="/layanan" element={<ServicesPage />} />
           <Route path="/galeri" element={<GalleryPage />} />
           <Route path="/edukasi" element={<EducationPage />} />
+          <Route path="/edukasi/:id" element={<ArticleDetailPage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
