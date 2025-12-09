@@ -42,6 +42,66 @@ export default function ServicesPage() {
         { step: 5, name: "Laporan & Impact", completed: true },
       ],
     },
+    {
+      id: 1,
+      title: "Pengelolaan Sampah Non-Organik",
+      description:
+        "Layanan pengumpulan dan pemilahan sampah anorganik untuk didaur ulang secara bertanggung jawab",
+      icon: "🌱",
+      features: [
+        "Pengumpulan sampah non-organik 2x/minggu",
+        "Pemilahan dan sorting otomatis",
+        "Pengiriman ke pusat daur ulang bersertifikat",
+        "Laporan dampak pengurangan limbah",
+      ],
+      processSteps: [
+        { step: 1, name: "Permintaan Layanan" },
+        { step: 2, name: "Penjadwalan Pickup" },
+        { step: 3, name: "Pengumpulan Sampah" },
+        { step: 4, name: "Sorting & Pemilahan" },
+        { step: 5, name: "Laporan & Impact", completed: true },
+      ],
+    },
+    {
+      id: 2,
+      title: "Program Edukasi Lingkungan",
+      description:
+        "Workshop, seminar, dan pelatihan tentang pengelolaan sampah dan lingkungan",
+      icon: "📚",
+      features: [
+        "Workshop pemilahan sampah",
+        "Seminar lingkungan untuk komunitas",
+        "Pelatihan composting praktis",
+        "Program sekolah ramah lingkungan",
+      ],
+      processSteps: [
+        { step: 1, name: "Permintaan Layanan" },
+        { step: 2, name: "Penjadwalan Program" },
+        { step: 3, name: "Pelaksanaan Workshop" },
+        { step: 4, name: "Evaluasi & Feedback" },
+        { step: 5, name: "Sertifikat & Report", completed: true },
+      ],
+    },
+    {
+      id: 3,
+      title: "Partnership & Kolaborasi",
+      description:
+        "Program kemitraan strategis untuk perusahaan, komunitas, dan organisasi yang peduli lingkungan",
+      icon: "🤝",
+      features: [
+        "Customized waste management solutions",
+        "CSR program implementation",
+        "Community engagement initiatives",
+        "Environmental impact reporting",
+      ],
+      processSteps: [
+        { step: 1, name: "Konsultasi Awal" },
+        { step: 2, name: "Desain Program" },
+        { step: 3, name: "Implementasi" },
+        { step: 4, name: "Monitoring & Evaluation" },
+        { step: 5, name: "Impact Report", completed: true },
+      ],
+    },
   ];
 
   const pricingPlans = [
