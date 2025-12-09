@@ -354,6 +354,12 @@ export default function ServicesPage() {
                   </ul>
 
                   <button
+                    onClick={() =>
+                      setSelectedPackage({
+                        name: plan.name,
+                        description: plan.description,
+                      })
+                    }
                     className={`rounded-md px-4 py-2 font-roboto text-sm font-medium transition-colors ${
                       plan.isPrimary
                         ? "bg-green-600 text-white hover:bg-green-700"
