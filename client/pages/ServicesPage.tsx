@@ -11,7 +11,8 @@ interface SelectedPackage {
 
 export default function ServicesPage() {
   const [activeTab, setActiveTab] = useState(0);
-  const [selectedPackage, setSelectedPackage] = useState<SelectedPackage | null>(null);
+  const [selectedPackage, setSelectedPackage] =
+    useState<SelectedPackage | null>(null);
 
   const serviceTabs = [
     { id: 0, name: "Sampah", icon: "🗑️" },
