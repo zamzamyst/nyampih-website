@@ -11,6 +11,7 @@ import {
 import { usePageTitle } from "@/hooks/use-page-title";
 
 export default function PickupPage() {
+  usePageTitle("Pickup");
   const [formData, setFormData] = useState({
     fullName: "",
     phone: "",
