@@ -2,9 +2,16 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import PackageModal from "@/components/PackageModal";
+
+interface SelectedPackage {
+  name: string;
+  description: string;
+}
 
 export default function ServicesPage() {
   const [activeTab, setActiveTab] = useState(0);
+  const [selectedPackage, setSelectedPackage] = useState<SelectedPackage | null>(null);
 
   const serviceTabs = [
     { id: 0, name: "Sampah", icon: "🗑️" },
