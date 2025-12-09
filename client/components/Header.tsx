@@ -86,7 +86,7 @@ export default function Header() {
             </div>
           </Link>
 
-          {/* Navigation */}
+          {/* Navigation - Desktop */}
           <nav className="hidden lg:flex items-center gap-6">
             {navigationLinks.map((link) => {
               if (link.path.startsWith("/")) {
