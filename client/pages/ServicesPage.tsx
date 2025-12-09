@@ -521,6 +521,13 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      <PackageModal
+        isOpen={selectedPackage !== null}
+        packageName={selectedPackage?.name || ""}
+        packageDescription={selectedPackage?.description || ""}
+        onClose={() => setSelectedPackage(null)}
+      />
+
       <Footer />
     </div>
   );
