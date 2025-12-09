@@ -9,7 +9,7 @@ const navigationLinks = [
   { name: "Edukasi", path: "/edukasi" },
   { name: "Marketplace", path: "/marketplace" },
   { name: "Impact", path: "/impact" },
-  { name: "Partnership", path: "#" },
+  { name: "Partnership", path: "/partnership" },
   { name: "Kontak", path: "#" },
 ];
 
