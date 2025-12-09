@@ -14,6 +14,7 @@ import EducationPage from "./pages/EducationPage";
 import ArticleDetailPage from "./pages/ArticleDetailPage";
 import MarketplacePage from "./pages/MarketplacePage";
 import ImpactPage from "./pages/ImpactPage";
+import PartnershipPage from "./pages/PartnershipPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -33,6 +34,7 @@ const App = () => (
           <Route path="/edukasi/:id" element={<ArticleDetailPage />} />
           <Route path="/marketplace" element={<MarketplacePage />} />
           <Route path="/impact" element={<ImpactPage />} />
+          <Route path="/partnership" element={<PartnershipPage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
