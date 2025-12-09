@@ -267,10 +267,13 @@ export default function EducationPage() {
                     </div>
 
                     {/* Read More Button */}
-                    <button className="mt-4 inline-flex items-center gap-2 text-green-600 hover:text-green-700 transition-colors">
+                    <Link
+                      to={`/edukasi/${article.id}`}
+                      className="mt-4 inline-flex items-center gap-2 text-green-600 hover:text-green-700 transition-colors"
+                    >
                       <span className="font-medium">Baca Selengkapnya</span>
                       <ArrowRight className="h-4 w-4" />
-                    </button>
+                    </Link>
                   </div>
                 </div>
               ))}
