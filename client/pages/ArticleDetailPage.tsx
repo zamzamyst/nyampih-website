@@ -144,8 +144,8 @@ const articles: Article[] = [
         <p className="text-gray-700 mb-6">
           Plastik adalah salah satu material yang paling sulit untuk didaur
           ulang dan dapat bertahan di lingkungan selama ratusan tahun.
-          Mengurangi penggunaan plastik di rumah adalah langkah kecil yang
-          dapat memberikan dampak besar terhadap lingkungan.
+          Mengurangi penggunaan plastik di rumah adalah langkah kecil yang dapat
+          memberikan dampak besar terhadap lingkungan.
         </p>
 
         <h2 className="text-2xl font-semibold text-gray-900 mb-4">
@@ -191,8 +191,8 @@ const articles: Article[] = [
           5. Gunakan Tupperware Daur Ulang
         </h3>
         <p className="text-gray-700 mb-6">
-          Ganti tas plastik untuk menyimpan makanan dengan menggunakan tupperware
-          yang dapat digunakan berkali-kali.
+          Ganti tas plastik untuk menyimpan makanan dengan menggunakan
+          tupperware yang dapat digunakan berkali-kali.
         </p>
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">
@@ -264,7 +264,8 @@ const articles: Article[] = [
         <p className="text-gray-700 mb-6">
           Pemilahan sampah adalah proses memisahkan sampah berdasarkan jenisnya
           seperti organik, non-organik, dan sampah berbahaya. Proses ini adalah
-          langkah pertama yang penting dalam manajemen sampah yang berkelanjutan.
+          langkah pertama yang penting dalam manajemen sampah yang
+          berkelanjutan.
         </p>
 
         <h2 className="text-2xl font-semibold text-gray-900 mb-4">
@@ -284,8 +285,8 @@ const articles: Article[] = [
         </h3>
         <p className="text-gray-700 mb-6">
           Sampah non-organik adalah sampah yang berasal dari bahan anorganik dan
-          sulit atau tidak bisa terurai secara alami. Contohnya: plastik, kertas,
-          logam, dan kaca.
+          sulit atau tidak bisa terurai secara alami. Contohnya: plastik,
+          kertas, logam, dan kaca.
         </p>
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">
@@ -321,8 +322,8 @@ const articles: Article[] = [
           3. Mengurangi Pencemaran Lingkungan
         </h3>
         <p className="text-gray-700 mb-6">
-          Pemilahan yang baik mencegah pencampuran sampah berbahaya dengan sampah
-          organik, sehingga mengurangi risiko pencemaran.
+          Pemilahan yang baik mencegah pencampuran sampah berbahaya dengan
+          sampah organik, sehingga mengurangi risiko pencemaran.
         </p>
 
         <h3 className="text-xl font-semibold text-gray-900 mb-3">
@@ -364,10 +365,10 @@ const articles: Article[] = [
           Kesimpulan
         </h2>
         <p className="text-gray-700 mb-6">
-          Pemilahan sampah adalah kunci untuk manajemen sampah yang berkelanjutan.
-          Dengan melakukan pemilahan yang benar, kita tidak hanya membantu
-          melindungi lingkungan tetapi juga berkontribusi pada ekonomi sirkular
-          yang lebih sehat.
+          Pemilahan sampah adalah kunci untuk manajemen sampah yang
+          berkelanjutan. Dengan melakukan pemilahan yang benar, kita tidak hanya
+          membantu melindungi lingkungan tetapi juga berkontribusi pada ekonomi
+          sirkular yang lebih sehat.
         </p>
       </div>
     ),
@@ -404,7 +405,9 @@ export default function ArticleDetailPage() {
     );
   }
 
-  const relatedArticles = articles.filter((a) => a.id !== article.id).slice(0, 2);
+  const relatedArticles = articles
+    .filter((a) => a.id !== article.id)
+    .slice(0, 2);
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
