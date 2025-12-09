@@ -408,6 +408,7 @@ const ProductDetailModal = ({
 };
 
 export default function MarketplacePage() {
+  usePageTitle("Marketplace");
   const [activeCategory, setActiveCategory] = useState("Semua Produk");
   const [buyModalOpen, setBuyModalOpen] = useState(false);
   const [detailModalOpen, setDetailModalOpen] = useState(false);
