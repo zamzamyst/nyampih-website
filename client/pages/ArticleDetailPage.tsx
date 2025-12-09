@@ -377,6 +377,7 @@ const articles: Article[] = [
 ];
 
 export default function ArticleDetailPage() {
+  usePageTitle("Edukasi");
   const { id } = useParams<{ id: string }>();
   const article = articles.find((a) => a.id === parseInt(id || "0"));
 
