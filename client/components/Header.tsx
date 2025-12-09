@@ -10,7 +10,7 @@ const navigationLinks = [
   { name: "Marketplace", path: "/marketplace" },
   { name: "Impact", path: "/impact" },
   { name: "Partnership", path: "/partnership" },
-  { name: "Kontak", path: "#" },
+  { name: "Kontak", path: "/kontak" },
 ];
 
 export default function Header() {
