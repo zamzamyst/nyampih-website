@@ -55,13 +55,11 @@ const galleryItems: GalleryItem[] = [
   {
     id: 4,
     title: "Fasilitas Pengolah Sampah",
-    description:
-      "Pusat Pengolahan dan Pemilahan Sampah yang Modern",
+    description: "Pusat Pengolahan dan Pemilahan Sampah yang Modern",
     category: "Fasilitas",
     date: "15 Februari 2024",
     location: "Bandung",
-    fullDescription:
-      "Pusat Pengolahan dan Pemilahan Sampah yang Modern",
+    fullDescription: "Pusat Pengolahan dan Pemilahan Sampah yang Modern",
     categoryColor: "bg-orange-50 border-orange-200 text-orange-700",
   },
 ];
@@ -133,8 +131,8 @@ export default function GalleryPage() {
             Dokumentasi & Kegiatan NYAMPIH
           </h1>
           <p className="text-lg text-gray-600">
-            Lihat dokumentasi berbagai kegiatan, event, dan fasilitas pengelolaan
-            sampah kami
+            Lihat dokumentasi berbagai kegiatan, event, dan fasilitas
+            pengelolaan sampah kami
           </p>
         </div>
       </div>
