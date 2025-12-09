@@ -75,6 +75,7 @@ interface SelectedItem {
 }
 
 export default function GalleryPage() {
+  usePageTitle("Galeri");
   const [selectedItem, setSelectedItem] = useState<SelectedItem | null>(null);
   const [activeCategory, setActiveCategory] = useState<string>("Semua");
 
