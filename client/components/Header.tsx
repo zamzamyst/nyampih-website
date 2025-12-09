@@ -25,7 +25,11 @@ export default function Header() {
       <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2" onClick={handleNavClick}>
+          <Link
+            to="/"
+            className="flex items-center gap-2"
+            onClick={handleNavClick}
+          >
             <svg
               width="32"
               height="32"
