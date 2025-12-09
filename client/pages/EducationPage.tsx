@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Search, ArrowRight } from "lucide-react";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 interface Article {
   id: number;
@@ -54,6 +55,7 @@ const articles: Article[] = [
 const categories = ["Semua", "Organik", "Non-Organik", "Lifestyle"];
 
 export default function EducationPage() {
+  usePageTitle("Edukasi");
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState("Semua");
 

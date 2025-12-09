@@ -1,8 +1,10 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 export default function Index() {
+  usePageTitle("Beranda");
   const stats = [
     { icon: "👥", number: "5,000+", label: "Pelanggan Aktif" },
     { icon: "♻️", number: "250", label: "Ton Sampah Diolah" },

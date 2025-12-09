@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PackageModal from "@/components/PackageModal";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 interface SelectedPackage {
   name: string;

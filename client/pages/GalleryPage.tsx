@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { X } from "lucide-react";
+import { usePageTitle } from "@/hooks/use-page-title";
 
 interface GalleryItem {
   id: number;
