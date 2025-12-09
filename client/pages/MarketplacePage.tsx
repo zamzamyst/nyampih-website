@@ -118,7 +118,6 @@ const BuyProductModal = ({
   };
 
   const handleSubmit = () => {
-    // In a real app, this would send the order to a backend
     console.log("Order submitted:", { product, ...formData });
     alert("Pesanan berhasil dikonfirmasi!");
     onClose();
@@ -127,13 +126,13 @@ const BuyProductModal = ({
   if (!isOpen || !product) return null;
 
   return (
-    <div className="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50">
-      <div className="bg-white rounded-lg border border-gray-200 w-full max-w-md shadow-lg">
+    <div className="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50 overflow-auto">
+      <div className="bg-white rounded-lg border border-gray-200 w-full max-w-sm shadow-lg my-auto max-h-[calc(100vh-2rem)] flex flex-col">
         {/* Header */}
-        <div className="border-b border-gray-200 p-6 flex items-start justify-between">
+        <div className="border-b border-gray-200 p-4 flex items-start justify-between flex-shrink-0">
           <div>
-            <h2 className="text-lg font-semibold text-gray-900">Beli Produk</h2>
-            <p className="text-sm text-gray-600 mt-1">Masukkan detail pembelian Anda</p>
+            <h2 className="text-base font-semibold text-gray-900">Beli Produk</h2>
+            <p className="text-xs text-gray-600 mt-0.5">Masukkan detail pembelian Anda</p>
           </div>
           <button
             onClick={onClose}
@@ -143,133 +142,136 @@ const BuyProductModal = ({
           </button>
         </div>
 
-        {/* Product Card */}
-        <div className="p-6 border-b border-gray-200">
-          <div className="rounded-lg border-2 border-gray-200 overflow-hidden">
-            <div className="flex h-32 items-center justify-center bg-gradient-to-br from-cyan-100 via-cyan-50 to-blue-50">
-              <svg
-                className="h-12 w-12 text-gray-300"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 64 64"
-              >
-                <path
-                  d="M32 18.6665V55.9998"
-                  strokeWidth="5.33333"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M8.00016 48C7.29292 48 6.61464 47.7191 6.11454 47.219C5.61445 46.7189 5.3335 46.0406 5.3335 45.3333V10.6667C5.3335 9.95942 5.61445 9.28115 6.11454 8.78105C6.61464 8.28095 7.29292 8 8.00016 8H21.3335C24.1625 8 26.8756 9.12381 28.876 11.1242C30.8764 13.1246 32.0002 15.8377 32.0002 18.6667C32.0002 15.8377 33.124 13.1246 35.1244 11.1242C37.1247 9.12381 39.8379 8 42.6668 8H56.0002C56.7074 8 57.3857 8.28095 57.8858 8.78105C58.3859 9.28115 58.6668 9.95942 58.6668 10.6667V45.3333C58.6668 46.0406 58.3859 46.7189 57.8858 47.219C57.3857 47.7191 56.7074 48 56.0002 48H40.0002C37.8784 48 35.8436 48.8429 34.3433 50.3431C32.843 51.8434 32.0002 53.8783 32.0002 56C32.0002 53.8783 31.1573 51.8434 29.657 50.3431C28.1567 48.8429 26.1219 48 24.0002 48H8.00016Z"
-                  strokeWidth="5.33333"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </div>
-            <div className="p-4">
-              <div className="flex items-center gap-2 mb-2">
-                <span
-                  className={`inline-block rounded-full border px-2 py-1 text-xs font-medium ${product.categoryColor}`}
+        {/* Scrollable Content */}
+        <div className="flex-1 overflow-y-auto">
+          {/* Product Card */}
+          <div className="p-4 border-b border-gray-200">
+            <div className="rounded-lg border-2 border-gray-200 overflow-hidden">
+              <div className="flex h-24 items-center justify-center bg-gradient-to-br from-cyan-100 via-cyan-50 to-blue-50">
+                <svg
+                  className="h-8 w-8 text-gray-300"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 64 64"
                 >
-                  {product.category}
-                </span>
-                <span className={`inline-block rounded-full px-2 py-1 text-xs font-medium ${product.status === "Tersedia" ? "bg-green-100 text-green-700" : "bg-yellow-100 text-yellow-700"}`}>
-                  {product.status}
-                </span>
+                  <path
+                    d="M32 18.6665V55.9998"
+                    strokeWidth="5.33333"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M8.00016 48C7.29292 48 6.61464 47.7191 6.11454 47.219C5.61445 46.7189 5.3335 46.0406 5.3335 45.3333V10.6667C5.3335 9.95942 5.61445 9.28115 6.11454 8.78105C6.61464 8.28095 7.29292 8 8.00016 8H21.3335C24.1625 8 26.8756 9.12381 28.876 11.1242C30.8764 13.1246 32.0002 15.8377 32.0002 18.6667C32.0002 15.8377 33.124 13.1246 35.1244 11.1242C37.1247 9.12381 39.8379 8 42.6668 8H56.0002C56.7074 8 57.3857 8.28095 57.8858 8.78105C58.3859 9.28115 58.6668 9.95942 58.6668 10.6667V45.3333C58.6668 46.0406 58.3859 46.7189 57.8858 47.219C57.3857 47.7191 56.7074 48 56.0002 48H40.0002C37.8784 48 35.8436 48.8429 34.3433 50.3431C32.843 51.8434 32.0002 53.8783 32.0002 56C32.0002 53.8783 31.1573 51.8434 29.657 50.3431C28.1567 48.8429 26.1219 48 24.0002 48H8.00016Z"
+                    strokeWidth="5.33333"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
               </div>
-              <h3 className="font-semibold text-gray-900">{product.name}</h3>
-              <p className="text-sm text-gray-600 mt-1">{product.description}</p>
-              <div className="mt-3">
-                <p className="text-2xl font-semibold text-green-600">Rp {product.price.toLocaleString("id-ID")}</p>
-                {product.unit && <p className="text-xs text-gray-600">{product.unit}</p>}
+              <div className="p-3">
+                <div className="flex items-center gap-2 mb-1 flex-wrap">
+                  <span
+                    className={`inline-block rounded-full border px-2 py-0.5 text-xs font-medium ${product.categoryColor}`}
+                  >
+                    {product.category}
+                  </span>
+                  <span className={`inline-block rounded-full px-2 py-0.5 text-xs font-medium ${product.status === "Tersedia" ? "bg-green-100 text-green-700" : "bg-yellow-100 text-yellow-700"}`}>
+                    {product.status}
+                  </span>
+                </div>
+                <h3 className="font-semibold text-gray-900 text-sm">{product.name}</h3>
+                <p className="text-xs text-gray-600 mt-1 line-clamp-2">{product.description}</p>
+                <div className="mt-2">
+                  <p className="text-lg font-semibold text-green-600">Rp {product.price.toLocaleString("id-ID")}</p>
+                  {product.unit && <p className="text-xs text-gray-600">{product.unit}</p>}
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        {/* Form Fields */}
-        <div className="p-6 space-y-4">
-          <div>
-            <label className="text-sm font-medium text-gray-700 block mb-2">Jumlah</label>
-            <input
-              type="number"
-              name="quantity"
-              min="1"
-              value={formData.quantity}
-              onChange={handleChange}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
-            />
-          </div>
+          {/* Form Fields */}
+          <div className="p-4 space-y-3">
+            <div>
+              <label className="text-xs font-medium text-gray-700 block mb-1">Jumlah</label>
+              <input
+                type="number"
+                name="quantity"
+                min="1"
+                value={formData.quantity}
+                onChange={handleChange}
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+              />
+            </div>
 
-          <div>
-            <label className="text-sm font-medium text-gray-700 block mb-2">Nama</label>
-            <input
-              type="text"
-              name="name"
-              value={formData.name}
-              onChange={handleChange}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
-            />
-          </div>
+            <div>
+              <label className="text-xs font-medium text-gray-700 block mb-1">Nama</label>
+              <input
+                type="text"
+                name="name"
+                value={formData.name}
+                onChange={handleChange}
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+              />
+            </div>
 
-          <div>
-            <label className="text-sm font-medium text-gray-700 block mb-2">Telepon</label>
-            <input
-              type="tel"
-              name="phone"
-              value={formData.phone}
-              onChange={handleChange}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
-            />
-          </div>
+            <div>
+              <label className="text-xs font-medium text-gray-700 block mb-1">Telepon</label>
+              <input
+                type="tel"
+                name="phone"
+                value={formData.phone}
+                onChange={handleChange}
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+              />
+            </div>
 
-          <div>
-            <label className="text-sm font-medium text-gray-700 block mb-2">Email</label>
-            <input
-              type="email"
-              name="email"
-              value={formData.email}
-              onChange={handleChange}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
-            />
-          </div>
+            <div>
+              <label className="text-xs font-medium text-gray-700 block mb-1">Email</label>
+              <input
+                type="email"
+                name="email"
+                value={formData.email}
+                onChange={handleChange}
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+              />
+            </div>
 
-          <div>
-            <label className="text-sm font-medium text-gray-700 block mb-2">Alamat</label>
-            <textarea
-              name="address"
-              value={formData.address}
-              onChange={handleChange}
-              rows={3}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
-            />
-          </div>
+            <div>
+              <label className="text-xs font-medium text-gray-700 block mb-1">Alamat</label>
+              <textarea
+                name="address"
+                value={formData.address}
+                onChange={handleChange}
+                rows={2}
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+              />
+            </div>
 
-          <div>
-            <label className="text-sm font-medium text-gray-700 block mb-2">Catatan</label>
-            <textarea
-              name="notes"
-              value={formData.notes}
-              onChange={handleChange}
-              rows={3}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
-            />
+            <div>
+              <label className="text-xs font-medium text-gray-700 block mb-1">Catatan</label>
+              <textarea
+                name="notes"
+                value={formData.notes}
+                onChange={handleChange}
+                rows={2}
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+              />
+            </div>
           </div>
         </div>
 
         {/* Footer */}
-        <div className="border-t border-gray-200 p-6 flex gap-3">
+        <div className="border-t border-gray-200 p-4 flex gap-2 flex-shrink-0">
           <button
             onClick={handleSubmit}
-            className="flex-1 bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700 font-medium flex items-center justify-center gap-2"
+            className="flex-1 bg-green-600 text-white py-1.5 px-3 rounded-lg hover:bg-green-700 font-medium flex items-center justify-center gap-1 text-sm"
           >
-            <ShoppingCart className="h-4 w-4" />
-            Konfirmasi Pembelian
+            <ShoppingCart className="h-3.5 w-3.5" />
+            Konfirmasi
           </button>
           <button
             onClick={onClose}
-            className="flex-1 border border-gray-300 text-gray-700 py-2 px-4 rounded-lg hover:bg-gray-50 font-medium"
+            className="flex-1 border border-gray-300 text-gray-700 py-1.5 px-3 rounded-lg hover:bg-gray-50 font-medium text-sm"
           >
             Batal
           </button>
@@ -291,13 +293,13 @@ const ProductDetailModal = ({
   if (!isOpen || !product) return null;
 
   return (
-    <div className="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50">
-      <div className="bg-white rounded-lg border border-gray-200 w-full max-w-md shadow-lg">
+    <div className="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50 overflow-auto">
+      <div className="bg-white rounded-lg border border-gray-200 w-full max-w-sm shadow-lg my-auto max-h-[calc(100vh-2rem)] flex flex-col">
         {/* Header */}
-        <div className="border-b border-gray-200 p-6 flex items-start justify-between">
+        <div className="border-b border-gray-200 p-4 flex items-start justify-between flex-shrink-0">
           <div>
-            <h2 className="text-lg font-semibold text-gray-900">Detail Produk</h2>
-            <p className="text-sm text-gray-600 mt-1">Informasi lebih lanjut tentang produk yang Anda pilih</p>
+            <h2 className="text-base font-semibold text-gray-900">Detail Produk</h2>
+            <p className="text-xs text-gray-600 mt-0.5">Informasi lebih lanjut tentang produk yang Anda pilih</p>
           </div>
           <button
             onClick={onClose}
@@ -307,48 +309,51 @@ const ProductDetailModal = ({
           </button>
         </div>
 
-        {/* Product Card */}
-        <div className="p-6">
-          <div className="rounded-lg border-2 border-gray-200 overflow-hidden">
-            <div className="flex h-48 items-center justify-center bg-gradient-to-br from-cyan-100 via-cyan-50 to-blue-50">
-              <svg
-                className="h-20 w-20 text-gray-300"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 64 64"
-              >
-                <path
-                  d="M32 18.6665V55.9998"
-                  strokeWidth="5.33333"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M8.00016 48C7.29292 48 6.61464 47.7191 6.11454 47.219C5.61445 46.7189 5.3335 46.0406 5.3335 45.3333V10.6667C5.3335 9.95942 5.61445 9.28115 6.11454 8.78105C6.61464 8.28095 7.29292 8 8.00016 8H21.3335C24.1625 8 26.8756 9.12381 28.876 11.1242C30.8764 13.1246 32.0002 15.8377 32.0002 18.6667C32.0002 15.8377 33.124 13.1246 35.1244 11.1242C37.1247 9.12381 39.8379 8 42.6668 8H56.0002C56.7074 8 57.3857 8.28095 57.8858 8.78105C58.3859 9.28115 58.6668 9.95942 58.6668 10.6667V45.3333C58.6668 46.0406 58.3859 46.7189 57.8858 47.219C57.3857 47.7191 56.7074 48 56.0002 48H40.0002C37.8784 48 35.8436 48.8429 34.3433 50.3431C32.843 51.8434 32.0002 53.8783 32.0002 56C32.0002 53.8783 31.1573 51.8434 29.657 50.3431C28.1567 48.8429 26.1219 48 24.0002 48H8.00016Z"
-                  strokeWidth="5.33333"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </div>
-            <div className="p-6">
-              <div className="flex items-center gap-2 mb-3">
-                <span
-                  className={`inline-block rounded-full border px-3 py-1 text-xs font-medium ${product.categoryColor}`}
+        {/* Scrollable Content */}
+        <div className="flex-1 overflow-y-auto">
+          {/* Product Card */}
+          <div className="p-4">
+            <div className="rounded-lg border-2 border-gray-200 overflow-hidden">
+              <div className="flex h-40 items-center justify-center bg-gradient-to-br from-cyan-100 via-cyan-50 to-blue-50">
+                <svg
+                  className="h-16 w-16 text-gray-300"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 64 64"
                 >
-                  {product.category}
-                </span>
+                  <path
+                    d="M32 18.6665V55.9998"
+                    strokeWidth="5.33333"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                  <path
+                    d="M8.00016 48C7.29292 48 6.61464 47.7191 6.11454 47.219C5.61445 46.7189 5.3335 46.0406 5.3335 45.3333V10.6667C5.3335 9.95942 5.61445 9.28115 6.11454 8.78105C6.61464 8.28095 7.29292 8 8.00016 8H21.3335C24.1625 8 26.8756 9.12381 28.876 11.1242C30.8764 13.1246 32.0002 15.8377 32.0002 18.6667C32.0002 15.8377 33.124 13.1246 35.1244 11.1242C37.1247 9.12381 39.8379 8 42.6668 8H56.0002C56.7074 8 57.3857 8.28095 57.8858 8.78105C58.3859 9.28115 58.6668 9.95942 58.6668 10.6667V45.3333C58.6668 46.0406 58.3859 46.7189 57.8858 47.219C57.3857 47.7191 56.7074 48 56.0002 48H40.0002C37.8784 48 35.8436 48.8429 34.3433 50.3431C32.843 51.8434 32.0002 53.8783 32.0002 56C32.0002 53.8783 31.1573 51.8434 29.657 50.3431C28.1567 48.8429 26.1219 48 24.0002 48H8.00016Z"
+                    strokeWidth="5.33333"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
               </div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">{product.name}</h3>
-              <p className="text-sm text-gray-600 mb-4">{product.description}</p>
-              <div className="mb-6">
-                <p className="text-3xl font-semibold text-green-600">Rp {product.price.toLocaleString("id-ID")}</p>
-                {product.unit && <p className="text-sm text-gray-600">{product.unit}</p>}
+              <div className="p-4">
+                <div className="flex items-center gap-2 mb-2">
+                  <span
+                    className={`inline-block rounded-full border px-2 py-0.5 text-xs font-medium ${product.categoryColor}`}
+                  >
+                    {product.category}
+                  </span>
+                </div>
+                <h3 className="text-sm font-semibold text-gray-900 mb-1">{product.name}</h3>
+                <p className="text-xs text-gray-600 mb-3 line-clamp-3">{product.description}</p>
+                <div className="mb-4">
+                  <p className="text-xl font-semibold text-green-600">Rp {product.price.toLocaleString("id-ID")}</p>
+                  {product.unit && <p className="text-xs text-gray-600">{product.unit}</p>}
+                </div>
+                <button className="w-full bg-green-600 text-white py-2 px-3 rounded-lg hover:bg-green-700 font-medium flex items-center justify-center gap-2 text-sm">
+                  <ShoppingCart className="h-4 w-4" />
+                  Beli Sekarang
+                </button>
               </div>
-              <button className="w-full bg-green-600 text-white py-3 px-4 rounded-lg hover:bg-green-700 font-medium flex items-center justify-center gap-2">
-                <ShoppingCart className="h-4 w-4" />
-                Beli Sekarang
-              </button>
             </div>
           </div>
         </div>
