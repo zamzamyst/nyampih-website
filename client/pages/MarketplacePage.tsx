@@ -476,7 +476,7 @@ export default function MarketplacePage() {
                 className="overflow-hidden rounded-xl border-2 border-gray-200 bg-white transition-all hover:shadow-lg"
               >
                 {/* Product Image */}
-                <div className="flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-cyan-100 via-cyan-50 to-blue-50">
+                <div className="relative flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-cyan-100 via-cyan-50 to-blue-50">
                   <svg
                     className="h-16 w-16 text-gray-300"
                     fill="none"
