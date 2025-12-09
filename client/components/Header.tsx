@@ -1,9 +1,10 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 
 const navigationLinks = [
   { name: "Beranda", path: "/" },
   { name: "Tentang Kami", path: "/tentang-kami" },
-  { name: "Layanan", path: "#" },
+  { name: "Layanan", path: "/layanan" },
   { name: "Galeri", path: "#" },
   { name: "Edukasi", path: "#" },
   { name: "Marketplace", path: "#" },
@@ -13,12 +14,22 @@ const navigationLinks = [
 ];
 
 export default function Header() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const handleNavClick = () => {
+    setMobileMenuOpen(false);
+  };
+
   return (
     <header className="w-full border-b border-gray-200 bg-white shadow-sm">
       <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2">
+          <Link
+            to="/"
+            className="flex items-center gap-2"
+            onClick={handleNavClick}
+          >
             <svg
               width="32"
               height="32"
@@ -79,7 +90,7 @@ export default function Header() {
             </div>
           </Link>
 
-          {/* Navigation */}
+          {/* Navigation - Desktop */}
           <nav className="hidden lg:flex items-center gap-6">
             {navigationLinks.map((link) => {
               if (link.path.startsWith("/")) {
@@ -111,21 +122,67 @@ export default function Header() {
           </button>
 
           {/* Mobile Menu Button */}
-          <button className="lg:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-700">
+          <button
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="lg:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:bg-gray-100 transition-colors"
+            aria-label="Toggle mobile menu"
+          >
             <svg
-              width="20"
-              height="20"
+              width="24"
+              height="24"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
               strokeWidth="2"
             >
-              <line x1="3" y1="6" x2="21" y2="6" />
-              <line x1="3" y1="12" x2="21" y2="12" />
-              <line x1="3" y1="18" x2="21" y2="18" />
+              {mobileMenuOpen ? (
+                <>
+                  <line x1="18" y1="6" x2="6" y2="18" />
+                  <line x1="6" y1="6" x2="18" y2="18" />
+                </>
+              ) : (
+                <>
+                  <line x1="3" y1="6" x2="21" y2="6" />
+                  <line x1="3" y1="12" x2="21" y2="12" />
+                  <line x1="3" y1="18" x2="21" y2="18" />
+                </>
+              )}
             </svg>
           </button>
         </div>
+
+        {/* Mobile Navigation Menu */}
+        {mobileMenuOpen && (
+          <nav className="lg:hidden mt-4 flex flex-col gap-2 border-t border-gray-200 pt-4">
+            {navigationLinks.map((link) => {
+              if (link.path.startsWith("/")) {
+                return (
+                  <Link
+                    key={link.name}
+                    to={link.path}
+                    onClick={handleNavClick}
+                    className="block px-3 py-2 rounded-md font-roboto text-sm font-normal text-gray-700 hover:bg-green-50 hover:text-green-600 transition-colors"
+                  >
+                    {link.name}
+                  </Link>
+                );
+              }
+              return (
+                <a
+                  key={link.name}
+                  href={link.path}
+                  onClick={handleNavClick}
+                  className="block px-3 py-2 rounded-md font-roboto text-sm font-normal text-gray-700 hover:bg-green-50 hover:text-green-600 transition-colors"
+                >
+                  {link.name}
+                </a>
+              );
+            })}
+            <button className="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-md bg-green-600 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors">
+              Jadwalkan Pickup
+            </button>
+          </nav>
+        )}
       </div>
     </header>
   );
