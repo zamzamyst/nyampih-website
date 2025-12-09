@@ -15,8 +15,8 @@ export default function ServicesPage() {
     useState<SelectedPackage | null>(null);
 
   const serviceTabs = [
-    { id: 0, name: "Sampah", icon: "🗑️" },
-    { id: 1, name: "Sampah", icon: "🌱" },
+    { id: 0, name: "Sampah Organik", icon: "🗑️" },
+    { id: 1, name: "Sampah Non-Organik", icon: "🌱" },
     { id: 2, name: "Edukasi", icon: "📚" },
     { id: 3, name: "Partnership", icon: "🤝" },
   ];
