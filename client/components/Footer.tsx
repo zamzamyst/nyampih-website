@@ -51,7 +51,7 @@ export default function Footer() {
                 />
                 <path
                   d="M13.3779 9.63277L17.4739 10.7308L18.5709 6.63477"
-                  stroke="#00C950"
+                  stroke="#00a9a9"
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
