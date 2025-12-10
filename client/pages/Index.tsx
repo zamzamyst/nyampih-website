@@ -67,8 +67,8 @@ export default function Index() {
             {/* Left Content */}
             <div className="space-y-6 lg:space-y-8">
               {/* Badge */}
-              <div className="inline-flex items-center rounded-full border border-green-100 bg-green-50 px-4 py-2">
-                <span className="text-sm font-normal text-green-600">
+              <div className="inline-flex items-center rounded-full border border-nyampih-primary-100 bg-nyampih-primary-50 px-4 py-2">
+                <span className="text-sm font-normal text-nyampih-primary-500">
                   ♻️ Platform Pengelolaan Sampah Terpadu
                 </span>
               </div>
@@ -89,7 +89,7 @@ export default function Index() {
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
                 <Link
                   to="/pickup"
-                  className="inline-flex items-center justify-center gap-2 rounded-md bg-green-600 px-6 py-3 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors"
+                  className="inline-flex items-center justify-center gap-2 rounded-md bg-nyampih-primary-500 px-6 py-3 font-roboto text-sm font-medium text-white hover:bg-nyampih-primary-600 transition-colors"
                 >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                     <path
@@ -125,7 +125,7 @@ export default function Index() {
                 </Link>
                 <Link
                   to="/layanan"
-                  className="inline-flex items-center justify-center gap-2 rounded-md border border-green-600 px-6 py-3 font-roboto text-sm font-medium text-green-600 hover:bg-green-50 transition-colors"
+                  className="inline-flex items-center justify-center gap-2 rounded-md border border-nyampih-primary-500 px-6 py-3 font-roboto text-sm font-medium text-nyampih-primary-500 hover:bg-nyampih-primary-50 transition-colors"
                 >
                   Pelajari Layanan Kami
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -161,7 +161,7 @@ export default function Index() {
             {stats.map((stat, idx) => (
               <div
                 key={idx}
-                className="rounded-lg border border-gray-200 bg-white p-6 sm:p-8"
+                className="rounded-lg border-2 border-nyampih-primary-300 bg-white p-6 sm:p-8"
               >
                 <div className="flex items-start justify-center mb-4">
                   <span className="text-3xl sm:text-4xl">{stat.icon}</span>
@@ -183,8 +183,8 @@ export default function Index() {
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           {/* Header */}
           <div className="mb-12 flex flex-col items-center text-center space-y-4">
-            <div className="inline-flex items-center rounded-full border border-green-100 bg-green-50 px-4 py-2">
-              <span className="text-sm font-normal text-green-600">
+            <div className="inline-flex items-center rounded-full border border-nyampih-primary-100 bg-nyampih-primary-50 px-4 py-2">
+              <span className="text-sm font-normal text-nyampih-primary-500">
                 Layanan Kami
               </span>
             </div>
@@ -204,7 +204,7 @@ export default function Index() {
                 key={idx}
                 className="rounded-xl border-2 border-gray-200 bg-white p-6 sm:p-8 hover:shadow-md transition-shadow"
               >
-                <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-lg bg-green-600">
+                <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-lg bg-nyampih-primary-500">
                   <span className="text-2xl text-white">{service.icon}</span>
                 </div>
                 <h3 className="mb-3 text-lg font-normal text-gray-900">
@@ -217,7 +217,7 @@ export default function Index() {
 
           {/* View All Button */}
           <div className="flex justify-center">
-            <button className="inline-flex items-center justify-center gap-2 rounded-md border border-green-600 px-6 py-3 font-roboto text-sm font-medium text-green-600 hover:bg-green-50 transition-colors">
+            <button className="inline-flex items-center justify-center gap-2 rounded-md border border-nyampih-primary-500 px-6 py-3 font-roboto text-sm font-medium text-nyampih-primary-500 hover:bg-nyampih-primary-50 transition-colors">
               Lihat Semua Layanan
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path
@@ -241,7 +241,7 @@ export default function Index() {
       </section>
 
       {/* CTA Section */}
-      <section className="w-full bg-green-600 text-white">
+      <section className="w-full bg-nyampih-primary-500 text-white">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="flex flex-col items-center text-center space-y-6">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-normal leading-tight">
@@ -254,26 +254,26 @@ export default function Index() {
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Link
                 to="/pickup"
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-white px-6 py-3 font-roboto text-sm font-medium text-green-600 hover:bg-gray-100 transition-colors"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-white px-6 py-3 font-roboto text-sm font-medium text-nyampih-primary-500 hover:bg-gray-100 transition-colors"
               >
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path
                     d="M5.3335 1.3335V4.00016"
-                    stroke="#008236"
+                    stroke="#00a9a9"
                     strokeWidth="1.33333"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
                   <path
                     d="M10.6665 1.3335V4.00016"
-                    stroke="#008236"
+                    stroke="#00a9a9"
                     strokeWidth="1.33333"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
                   <path
                     d="M12.6667 2.6665H3.33333C2.59695 2.6665 2 3.26346 2 3.99984V13.3332C2 14.0696 2.59695 14.6665 3.33333 14.6665H12.6667C13.403 14.6665 14 14.0696 14 13.3332V3.99984C14 3.26346 13.403 2.6665 12.6667 2.6665Z"
-                    stroke="#008236"
+                    stroke="#00a9a9"
                     strokeWidth="1.33333"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -290,7 +290,7 @@ export default function Index() {
               </Link>
               <Link
                 to="/kontak"
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-white px-6 py-3 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-white px-6 py-3 font-roboto text-sm font-medium text-white hover:bg-nyampih-primary-600 transition-colors"
               >
                 Hubungi Kami
               </Link>
@@ -324,8 +324,8 @@ export default function Index() {
 
                 {/* Article Content */}
                 <div className="p-6 sm:p-8">
-                  <div className="inline-flex items-center rounded-full bg-green-50 px-3 py-1 mb-4">
-                    <span className="text-xs sm:text-sm font-normal text-green-600">
+                  <div className="inline-flex items-center rounded-full bg-nyampih-primary-50 px-3 py-1 mb-4">
+                    <span className="text-xs sm:text-sm font-normal text-nyampih-primary-500">
                       {article.tag}
                     </span>
                   </div>
@@ -335,7 +335,7 @@ export default function Index() {
                   <p className="mb-4 text-base text-gray-600">
                     {article.description}
                   </p>
-                  <button className="inline-flex items-center justify-center gap-2 font-roboto text-sm font-medium text-green-600 hover:text-green-700 transition-colors">
+                  <button className="inline-flex items-center justify-center gap-2 font-roboto text-sm font-medium text-nyampih-primary-500 hover:text-nyampih-primary-600 transition-colors">
                     Baca Selengkapnya
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                       <path
@@ -361,7 +361,7 @@ export default function Index() {
 
           {/* View All Button */}
           <div className="flex justify-center">
-            <button className="inline-flex items-center justify-center gap-2 rounded-md border border-green-600 px-6 py-3 font-roboto text-sm font-medium text-green-600 hover:bg-green-50 transition-colors">
+            <button className="inline-flex items-center justify-center gap-2 rounded-md border border-nyampih-primary-500 px-6 py-3 font-roboto text-sm font-medium text-nyampih-primary-500 hover:bg-nyampih-primary-50 transition-colors">
               Lihat Semua Artikel
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path
