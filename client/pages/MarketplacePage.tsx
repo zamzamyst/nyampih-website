@@ -34,7 +34,7 @@ const products: Product[] = [
     price: 25000,
     unit: "per kg",
     status: "Tersedia",
-    categoryColor: "bg-green-50 border-green-200 text-green-700",
+    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
   },
   {
     id: 2,
@@ -74,7 +74,7 @@ const products: Product[] = [
     price: 55000,
     unit: "per liter",
     status: "Tersedia",
-    categoryColor: "bg-green-50 border-green-200 text-green-700",
+    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
   },
   {
     id: 6,
@@ -187,7 +187,7 @@ const BuyProductModal = ({
                     {product.category}
                   </span>
                   <span
-                    className={`inline-block rounded-full px-2 py-0.5 text-xs font-medium ${product.status === "Tersedia" ? "bg-green-100 text-green-700" : "bg-yellow-100 text-yellow-700"}`}
+                    className={`inline-block rounded-full px-2 py-0.5 text-xs font-medium ${product.status === "Tersedia" ? "bg-nyampih-primary-100 text-nyampih-primary-700" : "bg-yellow-100 text-yellow-700"}`}
                   >
                     {product.status}
                   </span>
@@ -222,7 +222,7 @@ const BuyProductModal = ({
                 min="1"
                 value={formData.quantity}
                 onChange={handleChange}
-                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-nyampih-primary-600"
               />
             </div>
 
@@ -235,7 +235,7 @@ const BuyProductModal = ({
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-nyampih-primary-600"
               />
             </div>
 
@@ -248,7 +248,7 @@ const BuyProductModal = ({
                 name="phone"
                 value={formData.phone}
                 onChange={handleChange}
-                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-nyampih-primary-600"
               />
             </div>
 
@@ -261,7 +261,7 @@ const BuyProductModal = ({
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-nyampih-primary-600"
               />
             </div>
 
@@ -274,7 +274,7 @@ const BuyProductModal = ({
                 value={formData.address}
                 onChange={handleChange}
                 rows={2}
-                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-nyampih-primary-600"
               />
             </div>
 
@@ -287,7 +287,7 @@ const BuyProductModal = ({
                 value={formData.notes}
                 onChange={handleChange}
                 rows={2}
-                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-green-600"
+                className="w-full px-2 py-1.5 text-sm border border-gray-300 rounded-lg focus:outline-none focus:border-nyampih-primary-600"
               />
             </div>
           </div>
@@ -297,7 +297,7 @@ const BuyProductModal = ({
         <div className="border-t border-gray-200 p-4 flex gap-2 flex-shrink-0">
           <button
             onClick={handleSubmit}
-            className="flex-1 bg-green-600 text-white py-1.5 px-3 rounded-lg hover:bg-green-700 font-medium flex items-center justify-center gap-1 text-sm"
+            className="flex-1 bg-nyampih-primary-600 text-white py-1.5 px-3 rounded-lg hover:bg-nyampih-primary-700 font-medium flex items-center justify-center gap-1 text-sm"
           >
             <ShoppingCart className="h-3.5 w-3.5" />
             Konfirmasi
@@ -394,7 +394,7 @@ const ProductDetailModal = ({
                     <p className="text-xs text-gray-600">{product.unit}</p>
                   )}
                 </div>
-                <button className="w-full bg-green-600 text-white py-2 px-3 rounded-lg hover:bg-green-700 font-medium flex items-center justify-center gap-2 text-sm">
+                <button className="w-full bg-nyampih-primary-600 text-white py-2 px-3 rounded-lg hover:bg-nyampih-primary-700 font-medium flex items-center justify-center gap-2 text-sm">
                   <ShoppingCart className="h-4 w-4" />
                   Beli Sekarang
                 </button>
@@ -461,7 +461,7 @@ export default function MarketplacePage() {
       {/* Hero Section */}
       <div className="border-b border-gray-200 bg-white px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl text-center">
-          <div className="mb-4 inline-block rounded-full border border-green-200 bg-green-50 px-4 py-2">
+          <div className="mb-4 inline-block rounded-full border border-nyampih-primary-200 bg-nyampih-primary-50 px-4 py-2">
             <span className="text-sm font-medium text-nyampih-primary-500">
               Marketplace
             </span>
@@ -587,14 +587,14 @@ export default function MarketplacePage() {
                   <div className="flex gap-3">
                     <button
                       onClick={() => handleBuyClick(product)}
-                      className="flex-1 bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700 font-medium flex items-center justify-center gap-2 transition-colors"
+                      className="flex-1 bg-nyampih-primary-600 text-white py-2 px-4 rounded-lg hover:bg-nyampih-primary-700 font-medium flex items-center justify-center gap-2 transition-colors"
                     >
                       <ShoppingCart className="h-4 w-4" />
                       Beli Sekarang
                     </button>
                     <button
                       onClick={() => handleDetailClick(product)}
-                      className="flex-1 border border-green-600 text-green-600 py-2 px-4 rounded-lg hover:bg-green-50 font-medium transition-colors"
+                      className="flex-1 border border-nyampih-primary-600 text-nyampih-primary-600 py-2 px-4 rounded-lg hover:bg-nyampih-primary-50 font-medium transition-colors"
                     >
                       Detail
                     </button>
@@ -615,7 +615,7 @@ export default function MarketplacePage() {
 
           <div className="grid gap-8 md:grid-cols-3">
             <div className="rounded-lg border border-gray-200 p-6 text-center">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 mx-auto mb-4">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-nyampih-primary-100 mx-auto mb-4">
                 <svg
                   className="h-6 w-6 text-nyampih-primary-500"
                   fill="none"
@@ -639,7 +639,7 @@ export default function MarketplacePage() {
             </div>
 
             <div className="rounded-lg border border-gray-200 p-6 text-center">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 mx-auto mb-4">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-nyampih-primary-100 mx-auto mb-4">
                 <svg
                   className="h-6 w-6 text-nyampih-primary-500"
                   fill="none"
@@ -663,7 +663,7 @@ export default function MarketplacePage() {
             </div>
 
             <div className="rounded-lg border border-gray-200 p-6 text-center">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 mx-auto mb-4">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-nyampih-primary-100 mx-auto mb-4">
                 <svg
                   className="h-6 w-6 text-nyampih-primary-500"
                   fill="none"

@@ -193,7 +193,7 @@ export default function PartnershipPage() {
                   <ul className="space-y-3">
                     {type.features.map((feature, idx) => (
                       <li key={idx} className="flex items-start gap-3">
-                        <CheckCircle2 className="h-5 w-5 text-green-600 flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 className="h-5 w-5 text-nyampih-primary-600 flex-shrink-0 mt-0.5" />
                         <span className="text-sm text-gray-700">{feature}</span>
                       </li>
                     ))}
@@ -218,7 +218,7 @@ export default function PartnershipPage() {
             {benefits.map((benefit, idx) => (
               <div
                 key={idx}
-                className="rounded-xl border border-gray-200 p-6 hover:border-green-300 transition-colors"
+                className="rounded-xl border border-gray-200 p-6 hover:border-nyampih-primary-300 transition-colors"
               >
                 <div className="mb-4 text-4xl">{benefit.icon}</div>
                 <h3 className="mb-3 text-lg font-semibold text-gray-900">
@@ -247,7 +247,7 @@ export default function PartnershipPage() {
             {partners.map((partner, idx) => (
               <div
                 key={idx}
-                className="flex flex-col items-center justify-center rounded-lg border-2 border-gray-200 p-6 text-center hover:border-green-300 transition-colors"
+                className="flex flex-col items-center justify-center rounded-lg border-2 border-gray-200 p-6 text-center hover:border-nyampih-primary-300 transition-colors"
               >
                 <div className="mb-3 text-5xl">{partner.logo}</div>
                 <p className="text-xs sm:text-sm font-medium text-gray-700">
@@ -287,7 +287,7 @@ export default function PartnershipPage() {
                   value={formData.companyName}
                   onChange={handleChange}
                   required
-                  className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:outline-none"
+                  className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-nyampih-primary-500 focus:outline-none"
                   placeholder="Masukkan nama perusahaan"
                 />
               </div>
@@ -301,7 +301,7 @@ export default function PartnershipPage() {
                   value={formData.contactPerson}
                   onChange={handleChange}
                   required
-                  className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:outline-none"
+                  className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-nyampih-primary-500 focus:outline-none"
                   placeholder="Masukkan nama kontak"
                 />
               </div>
@@ -319,7 +319,7 @@ export default function PartnershipPage() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:outline-none"
+                  className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-nyampih-primary-500 focus:outline-none"
                   placeholder="Masukkan email"
                 />
               </div>
@@ -333,7 +333,7 @@ export default function PartnershipPage() {
                   value={formData.phone}
                   onChange={handleChange}
                   required
-                  className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:outline-none"
+                  className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-nyampih-primary-500 focus:outline-none"
                   placeholder="Masukkan nomor telepon"
                 />
               </div>
@@ -376,7 +376,7 @@ export default function PartnershipPage() {
             {/* Submit Button */}
             <button
               type="submit"
-              className="flex w-full items-center justify-center gap-2 rounded-lg bg-green-600 py-3 font-medium text-white hover:bg-green-700 transition-colors"
+              className="flex w-full items-center justify-center gap-2 rounded-lg bg-nyampih-primary-600 py-3 font-medium text-white hover:bg-nyampih-primary-700 transition-colors"
             >
               <Send className="h-5 w-5" />
               Kirim Pengajuan

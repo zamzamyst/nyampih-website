@@ -341,7 +341,7 @@ export default function PickupPage() {
                     {wasteTypes.map((type) => (
                       <label
                         key={type}
-                        className="flex items-center gap-3 rounded-lg border-2 border-gray-200 p-3 cursor-pointer hover:border-green-300 transition-colors"
+                        className="flex items-center gap-3 rounded-lg border-2 border-gray-200 p-3 cursor-pointer hover:border-nyampih-primary-300 transition-colors"
                       >
                         <input
                           type="checkbox"
@@ -407,7 +407,7 @@ export default function PickupPage() {
                         value={formData.pickupDate}
                         onChange={handleInputChange}
                         required
-                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 focus:border-green-600 focus:outline-none"
+                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 focus:border-nyampih-primary-600 focus:outline-none"
                       />
                     </div>
                     <div>
@@ -488,7 +488,7 @@ export default function PickupPage() {
             {/* Right Column - Summary & Help */}
             <div className="space-y-6">
               {/* Summary Card */}
-              <div className="rounded-lg border-2 border-green-300 bg-green-50 p-6">
+              <div className="rounded-lg border-2 border-nyampih-primary-300 bg-nyampih-primary-50 p-6">
                 <h3 className="text-base font-light text-nyampih-primary-900 mb-4">
                   Ringkasan
                 </h3>
