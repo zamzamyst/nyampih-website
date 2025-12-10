@@ -102,7 +102,7 @@ export default function PackageModal({
                 value={formData.namaLengkap}
                 onChange={handleInputChange}
                 required
-                className="font-roboto mt-1 block w-full rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-green-600 focus:outline-none focus:ring-1 focus:ring-green-600"
+                className="font-roboto mt-1 block w-full rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-nyampih-primary-500 focus:outline-none focus:ring-1 focus:ring-nyampih-primary-500"
                 placeholder="Nama Anda"
               />
             </div>
@@ -116,7 +116,7 @@ export default function PackageModal({
                 value={formData.nomorTelepon}
                 onChange={handleInputChange}
                 required
-                className="font-roboto mt-1 block w-full rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-green-600 focus:outline-none focus:ring-1 focus:ring-green-600"
+                className="font-roboto mt-1 block w-full rounded-md border border-gray-200 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-nyampih-primary-500 focus:outline-none focus:ring-1 focus:ring-nyampih-primary-500"
                 placeholder="Nomor telepon"
               />
             </div>
@@ -191,7 +191,7 @@ export default function PackageModal({
           <div className="flex flex-col gap-3 sm:flex-row">
             <button
               type="submit"
-              className="flex items-center justify-center gap-2 rounded-md bg-green-600 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors flex-1"
+              className="flex items-center justify-center gap-2 rounded-md bg-nyampih-primary-500 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-nyampih-primary-600 transition-colors flex-1"
             >
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path
@@ -228,13 +228,13 @@ export default function PackageModal({
             <button
               type="button"
               onClick={onClose}
-              className="flex items-center justify-center gap-2 rounded-md border-2 border-green-600 px-4 py-2 font-roboto text-sm font-medium text-green-700 hover:bg-green-50 transition-colors"
+              className="flex items-center justify-center gap-2 rounded-md border-2 border-nyampih-primary-500 px-4 py-2 font-roboto text-sm font-medium text-nyampih-primary-500 hover:bg-nyampih-primary-50 transition-colors"
             >
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <g clipPath="url(#clip0)">
                   <path
                     d="M9.2215 11.0454C9.35918 11.1086 9.5143 11.1231 9.66129 11.0863C9.80828 11.0496 9.93839 10.9639 10.0302 10.8434L10.2668 10.5334C10.391 10.3678 10.5521 10.2334 10.7372 10.1408C10.9224 10.0482 11.1265 10 11.3335 10H13.3335C13.6871 10 14.0263 10.1405 14.2763 10.3906C14.5264 10.6406 14.6668 10.9798 14.6668 11.3334V13.3334C14.6668 13.687 14.5264 14.0261 14.2763 14.2762C14.0263 14.5262 13.6871 14.6667 13.3335 14.6667C10.1509 14.6667 7.09865 13.4024 4.84821 11.152C2.59778 8.90155 1.3335 5.8493 1.3335 2.66671C1.3335 2.31309 1.47397 1.97395 1.72402 1.7239C1.97407 1.47385 2.31321 1.33337 2.66683 1.33337H4.66683C5.02045 1.33337 5.35959 1.47385 5.60964 1.7239C5.85969 1.97395 6.00016 2.31309 6.00016 2.66671V4.66671C6.00016 4.8737 5.95197 5.07785 5.8594 5.26299C5.76683 5.44813 5.63242 5.60918 5.46683 5.73337L5.15483 5.96737C5.03244 6.06083 4.94618 6.19376 4.91069 6.34361C4.8752 6.49345 4.89268 6.65096 4.96016 6.78937C5.87128 8.63995 7.36978 10.1366 9.2215 11.0454Z"
-                    stroke="#008236"
+                    stroke="#00a9a9"
                     strokeWidth="1.33333"
                     strokeLinecap="round"
                     strokeLinejoin="round"
