@@ -320,7 +320,7 @@ export default function Index() {
                 className="rounded-xl border border-gray-200 bg-white overflow-hidden hover:shadow-md transition-shadow"
               >
                 {/* Article Image Placeholder */}
-                <div className="w-full h-48 bg-gradient-to-br from-green-100 to-blue-100"></div>
+                <div className="w-full h-48 bg-gradient-to-br from-nyampih-primary-100 to-blue-100"></div>
 
                 {/* Article Content */}
                 <div className="p-6 sm:p-8">
