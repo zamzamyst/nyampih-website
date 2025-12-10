@@ -489,15 +489,15 @@ export default function PickupPage() {
             <div className="space-y-6">
               {/* Summary Card */}
               <div className="rounded-lg border-2 border-green-300 bg-green-50 p-6">
-                <h3 className="text-base font-light text-green-900 mb-4">
+                <h3 className="text-base font-light text-nyampih-primary-900 mb-4">
                   Ringkasan
                 </h3>
                 <div className="space-y-4">
                   <div>
-                    <p className="text-xs text-green-700 font-medium">
+                    <p className="text-xs text-nyampih-primary-700 font-medium">
                       Tanggal
                     </p>
-                    <p className="text-base text-green-900">
+                    <p className="text-base text-nyampih-primary-900">
                       {formData.pickupDate || "-"}
                     </p>
                   </div>

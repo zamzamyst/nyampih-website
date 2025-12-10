@@ -394,7 +394,7 @@ export default function AboutPage() {
             {testimonials.map((testimonial, idx) => (
               <div
                 key={idx}
-                className="rounded-xl border border-green-200 bg-white p-6 sm:p-8"
+                className="rounded-xl border-2 border-nyampih-primary-300 bg-white p-6 sm:p-8"
               >
                 <svg
                   width="32"

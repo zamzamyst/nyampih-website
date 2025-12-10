@@ -20,7 +20,7 @@ export default function ImpactPage() {
       unit: "Ton",
       title: "Sampah Diolah",
       description: "Total sampah yang berhasil didaur ulang tahun ini",
-      color: "bg-green-100",
+      color: "bg-nyampih-primary-100",
     },
     {
       icon: Wind,
@@ -28,7 +28,7 @@ export default function ImpactPage() {
       unit: "Ton",
       title: "CO₂ Berkurang",
       description: "Pengurangan emisi karbon setara dengan...",
-      color: "bg-green-100",
+      color: "bg-nyampih-primary-100",
     },
     {
       icon: Users,
@@ -36,7 +36,7 @@ export default function ImpactPage() {
       unit: "",
       title: "Pelanggan Aktif",
       description: "Rumah tangga dan bisnis yang bergabung",
-      color: "bg-green-100",
+      color: "bg-nyampih-primary-100",
     },
     {
       icon: TrendingUp,
@@ -44,7 +44,7 @@ export default function ImpactPage() {
       unit: "",
       title: "Tingkat Kepuasan",
       description: "Rating dari pelanggan kami",
-      color: "bg-green-100",
+      color: "bg-nyampih-primary-100",
     },
   ];
 
@@ -122,7 +122,7 @@ export default function ImpactPage() {
       label: "Setara dengan",
       number: "50,000",
       unit: "Pohon ditanam",
-      color: "text-green-600",
+      color: "text-nyampih-primary-500",
     },
     {
       label: "Menyelamatkan",
@@ -164,7 +164,7 @@ export default function ImpactPage() {
       <div className="bg-gradient-to-b from-blue-50 to-white px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl text-center">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-green-500 px-4 py-2">
-            <span className="text-sm font-medium text-green-600">
+            <span className="text-sm font-medium text-nyampih-primary-500">
               Impact & Komunitas
             </span>
           </div>
@@ -202,11 +202,11 @@ export default function ImpactPage() {
                     <IconComponent className="h-8 w-8 text-green-600" />
                   </div>
                   <div className="mb-2 flex items-baseline gap-2">
-                    <span className="text-3xl font-bold text-green-600">
+                    <span className="text-3xl font-bold text-nyampih-primary-500">
                       {stat.number}
                     </span>
                     {stat.unit && (
-                      <span className="text-lg font-semibold text-green-600">
+                      <span className="text-lg font-semibold text-nyampih-primary-500">
                         {stat.unit}
                       </span>
                     )}
@@ -345,10 +345,10 @@ export default function ImpactPage() {
                     {story.description}
                   </p>
 
-                  <div className="rounded-lg border border-green-200 p-3">
-                    <Award className="mb-2 h-5 w-5 text-green-600" />
+                  <div className="rounded-lg border border-nyampih-primary-300 p-3">
+                    <Award className="mb-2 h-5 w-5 text-nyampih-primary-500" />
                     <p className="text-xs text-gray-700">Achievement:</p>
-                    <p className="text-sm font-semibold text-green-600">
+                    <p className="text-sm font-semibold text-nyampih-primary-500">
                       {story.achievement}
                     </p>
                   </div>

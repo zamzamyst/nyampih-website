@@ -199,7 +199,7 @@ const BuyProductModal = ({
                   {product.description}
                 </p>
                 <div className="mt-2">
-                  <p className="text-lg font-semibold text-green-600">
+                  <p className="text-lg font-semibold text-nyampih-primary-500">
                     Rp {product.price.toLocaleString("id-ID")}
                   </p>
                   {product.unit && (
@@ -462,7 +462,7 @@ export default function MarketplacePage() {
       <div className="border-b border-gray-200 bg-white px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl text-center">
           <div className="mb-4 inline-block rounded-full border border-green-200 bg-green-50 px-4 py-2">
-            <span className="text-sm font-medium text-green-700">
+            <span className="text-sm font-medium text-nyampih-primary-500">
               Marketplace
             </span>
           </div>
@@ -548,8 +548,8 @@ export default function MarketplacePage() {
                     <span
                       className={`inline-block rounded-full px-3 py-1 text-xs font-medium ${
                         product.status === "Tersedia"
-                          ? "bg-green-500 text-white"
-                          : "bg-yellow-500 text-white"
+                      ? "bg-nyampih-primary-500 text-white"
+                      : "bg-yellow-500 text-white"
                       }`}
                     >
                       {product.status}
@@ -617,7 +617,7 @@ export default function MarketplacePage() {
             <div className="rounded-lg border border-gray-200 p-6 text-center">
               <div className="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 mx-auto mb-4">
                 <svg
-                  className="h-6 w-6 text-green-600"
+                  className="h-6 w-6 text-nyampih-primary-500"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -641,7 +641,7 @@ export default function MarketplacePage() {
             <div className="rounded-lg border border-gray-200 p-6 text-center">
               <div className="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 mx-auto mb-4">
                 <svg
-                  className="h-6 w-6 text-green-600"
+                  className="h-6 w-6 text-nyampih-primary-500"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -665,7 +665,7 @@ export default function MarketplacePage() {
             <div className="rounded-lg border border-gray-200 p-6 text-center">
               <div className="flex h-12 w-12 items-center justify-center rounded-full bg-green-100 mx-auto mb-4">
                 <svg
-                  className="h-6 w-6 text-green-600"
+                  className="h-6 w-6 text-nyampih-primary-500"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"

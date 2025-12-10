@@ -247,7 +247,7 @@ export default function Index() {
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-normal leading-tight">
               Mulai Kelola Sampah Anda Hari Ini
             </h2>
-            <p className="max-w-2xl text-base sm:text-lg text-green-50">
+            <p className="max-w-2xl text-base sm:text-lg text-white">
               Bergabunglah dengan ribuan pelanggan yang telah mempercayai
               NYAMPIH untuk pengelolaan sampah yang lebih baik
             </p>
@@ -280,7 +280,7 @@ export default function Index() {
                   />
                   <path
                     d="M2 6.6665H14"
-                    stroke="#008236"
+                    stroke="#00a9a9"
                     strokeWidth="1.33333"
                     strokeLinecap="round"
                     strokeLinejoin="round"

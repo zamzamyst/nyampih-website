@@ -21,7 +21,7 @@ export default function KontakPage() {
       title: "Telepon",
       detail: "+62 812-3456-7890",
       info: "Senin - Jumat: 08:00 - 17:00 WIB",
-      bgColor: "bg-green-600",
+      bgColor: "bg-nyampih-primary-500",
     },
     {
       id: 2,
@@ -29,7 +29,7 @@ export default function KontakPage() {
       title: "WhatsApp Business",
       detail: "+62 812-3456-7890",
       info: "Respon cepat 24/7",
-      bgColor: "bg-green-600",
+      bgColor: "bg-nyampih-primary-500",
     },
     {
       id: 3,
@@ -37,7 +37,7 @@ export default function KontakPage() {
       title: "Email",
       detail: "info@nyampih.id",
       info: "Respon dalam 24 jam",
-      bgColor: "bg-green-600",
+      bgColor: "bg-nyampih-primary-500",
     },
     {
       id: 4,
@@ -45,7 +45,7 @@ export default function KontakPage() {
       title: "Alamat Kantor",
       detail: "Jl. Lingkungan Hijau No. 123",
       info: "Jakarta Selatan, DKI Jakarta 12345",
-      bgColor: "bg-green-600",
+      bgColor: "bg-nyampih-primary-500",
     },
   ];
 
@@ -144,7 +144,7 @@ export default function KontakPage() {
                   <h3 className="mb-3 text-center text-lg font-light text-gray-900">
                     {card.title}
                   </h3>
-                  <p className="mb-2 text-center text-base font-light text-green-600">
+                  <p className="mb-2 text-center text-base font-light text-nyampih-primary-500">
                     {card.detail}
                   </p>
                   <p className="text-center text-sm text-gray-600">
@@ -261,7 +261,7 @@ export default function KontakPage() {
               {/* Operating Hours */}
               <div className="rounded-lg border-2 border-gray-200 p-6 bg-white">
                 <div className="mb-4 flex items-center gap-3">
-                  <div className="rounded-lg bg-green-600 p-3">
+                  <div className="rounded-lg bg-nyampih-primary-500 p-3">
                     <Clock className="h-6 w-6 text-white" />
                   </div>
                   <h3 className="text-lg font-light text-gray-900">
@@ -279,7 +279,7 @@ export default function KontakPage() {
                       }`}
                     >
                       <span className="text-sm text-gray-700">{item.day}</span>
-                      <span className="text-sm font-medium text-green-600">
+                      <span className="text-sm font-medium text-nyampih-primary-500">
                         {item.time}
                       </span>
                     </div>
