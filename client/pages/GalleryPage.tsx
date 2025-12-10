@@ -27,7 +27,7 @@ const galleryItems: GalleryItem[] = [
     location: "Jakarta Selatan",
     fullDescription:
       "Pelatihan pembuatan kompos dari sampah organik rumah tangga di Jakarta Selatan",
-    categoryColor: "bg-green-50 border-green-200 text-green-700",
+    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
   },
   {
     id: 2,
@@ -124,7 +124,7 @@ export default function GalleryPage() {
       {/* Hero Section */}
       <div className="border-b border-gray-200 bg-white px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl text-center">
-          <div className="mb-4 inline-block rounded-full border border-green-200 bg-green-50 px-4 py-2">
+          <div className="mb-4 inline-block rounded-full border border-nyampih-primary-200 bg-nyampih-primary-50 px-4 py-2">
             <span className="text-sm font-medium text-nyampih-primary-500">
               Galeri Kegiatan
             </span>
@@ -212,8 +212,7 @@ export default function GalleryPage() {
                     </p>
                   </div>
                   <div className="absolute top-4 right-4">
-                    <span
-                      className={`inline-block rounded-full border px-3 py-1 text-xs font-medium ${item.categoryColor}`}
+                    <span className={`inline-block rounded-full border px-3 py-1 text-xs font-medium ${item.categoryColor}`}
                     >
                       {item.category}
                     </span>

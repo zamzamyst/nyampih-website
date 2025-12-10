@@ -110,7 +110,7 @@ export default function KontakPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="mb-4 flex justify-center">
-              <span className="inline-block rounded-md border border-green-600 px-3 py-1 text-xs font-medium text-green-700">
+              <span className="inline-block rounded-md border border-nyampih-primary-600 px-3 py-1 text-xs font-medium text-nyampih-primary-700">
                 Hubungi Kami
               </span>
             </div>
@@ -247,7 +247,7 @@ export default function KontakPage() {
 
                   <button
                     type="submit"
-                    className="w-full flex items-center justify-center gap-2 rounded-md bg-green-600 px-6 py-3 text-white font-medium hover:bg-green-700 transition-colors"
+                    className="w-full flex items-center justify-center gap-2 rounded-md bg-nyampih-primary-600 px-6 py-3 text-white font-medium hover:bg-nyampih-primary-700 transition-colors"
                   >
                     <Send className="h-4 w-4" />
                     Kirim Pesan
@@ -369,7 +369,7 @@ export default function KontakPage() {
               <p className="mb-6 text-center text-gray-600">
                 Google Maps akan ditampilkan di sini
               </p>
-              <button className="rounded-md border border-green-600 px-6 py-2 text-sm font-medium text-green-700 hover:bg-green-50 transition-colors">
+              <button className="rounded-md border border-nyampih-primary-600 px-6 py-2 text-sm font-medium text-nyampih-primary-700 hover:bg-nyampih-primary-50 transition-colors">
                 Buka di Google Maps
               </button>
             </div>
@@ -389,11 +389,11 @@ export default function KontakPage() {
               channel
             </p>
             <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
-              <button className="flex items-center justify-center gap-2 rounded-md bg-green-600 px-6 py-3 text-white font-medium hover:bg-green-700 transition-colors">
+              <button className="flex items-center justify-center gap-2 rounded-md bg-nyampih-primary-600 px-6 py-3 text-white font-medium hover:bg-nyampih-primary-700 transition-colors">
                 <MessageCircle className="h-4 w-4" />
                 Chat via WhatsApp
               </button>
-              <button className="flex items-center justify-center gap-2 rounded-md border border-green-600 px-6 py-3 text-green-700 font-medium hover:bg-green-50 transition-colors">
+              <button className="flex items-center justify-center gap-2 rounded-md border border-nyampih-primary-600 px-6 py-3 text-nyampih-primary-700 font-medium hover:bg-nyampih-primary-50 transition-colors">
                 <Phone className="h-4 w-4" />
                 Telepon Sekarang
               </button>

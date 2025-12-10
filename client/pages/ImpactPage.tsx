@@ -163,7 +163,7 @@ export default function ImpactPage() {
       {/* Hero Section */}
       <div className="bg-gradient-to-b from-blue-50 to-white px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl text-center">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-green-500 px-4 py-2">
+          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-nyampih-primary-500 px-4 py-2">
             <span className="text-sm font-medium text-nyampih-primary-500">
               Impact & Komunitas
             </span>
@@ -280,11 +280,11 @@ export default function ImpactPage() {
                     <h3 className="mb-2 text-lg font-semibold text-gray-900">
                       {partner.name}
                     </h3>
-                    <div className="inline-block rounded-full border border-green-500 px-3 py-1 text-xs font-medium text-green-600">
+                    <div className="inline-block rounded-full border border-nyampih-primary-500 px-3 py-1 text-xs font-medium text-nyampih-primary-600">
                       {partner.category}
                     </div>
                   </div>
-                  <div className="rounded-full bg-green-500 px-3 py-1 text-xs font-medium text-white">
+                  <div className="rounded-full bg-nyampih-primary-500 px-3 py-1 text-xs font-medium text-white">
                     {partner.since}
                   </div>
                 </div>
@@ -327,7 +327,7 @@ export default function ImpactPage() {
                 {/* Story Card Image Area */}
                 <div className="relative flex h-48 items-center justify-center bg-gradient-to-br from-cyan-100 to-blue-100">
                   <BarChart3 className="h-16 w-16 text-gray-300" />
-                  <div className="absolute bottom-4 right-4 rounded-full bg-green-600 px-3 py-1 text-xs font-medium text-white">
+                  <div className="absolute bottom-4 right-4 rounded-full bg-nyampih-primary-600 px-3 py-1 text-xs font-medium text-white">
                     {story.type}
                   </div>
                 </div>
@@ -337,7 +337,7 @@ export default function ImpactPage() {
                   <h3 className="mb-2 text-lg font-semibold text-gray-900">
                     {story.title}
                   </h3>
-                  <div className="mb-3 inline-block rounded-full border border-green-500 px-3 py-1 text-xs font-medium text-green-600">
+                  <div className="mb-3 inline-block rounded-full border border-nyampih-primary-500 px-3 py-1 text-xs font-medium text-nyampih-primary-600">
                     {story.location}
                   </div>
 
