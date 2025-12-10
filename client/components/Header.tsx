@@ -33,16 +33,8 @@ export default function Header() {
             <img
               src="https://cdn.builder.io/api/v1/image/assets%2F61c19c5585734beb9d31f469bb62c5b3%2F721903f23d144eeaa24b80cda1110a69?format=webp&width=800"
               alt="NYAMPIH Logo"
-              className="h-10 w-auto"
+              className="h-12 w-auto"
             />
-            <div className="flex flex-col">
-              <span className="font-roboto text-lg font-normal text-gray-900">
-                NYAMPIH
-              </span>
-              <span className="font-roboto text-xs font-normal text-gray-600">
-                Nyampah Pilih-pilih
-              </span>
-            </div>
           </Link>
 
           {/* Navigation - Desktop */}
