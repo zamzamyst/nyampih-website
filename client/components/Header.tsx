@@ -31,9 +31,9 @@ export default function Header() {
             onClick={handleNavClick}
           >
             <img
-              src="https://cdn.builder.io/api/v1/image/assets%2F61c19c5585734beb9d31f469bb62c5b3%2F721903f23d144eeaa24b80cda1110a69?format=webp&width=800"
+              src="https://cdn.builder.io/api/v1/image/assets%2F61c19c5585734beb9d31f469bb62c5b3%2F299c4eab60d045718b0f63f105bcd874?format=webp&width=800"
               alt="NYAMPIH Logo"
-              className="h-12 w-auto"
+              className="h-14 w-auto"
             />
           </Link>
 
