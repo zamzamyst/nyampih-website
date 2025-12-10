@@ -483,7 +483,7 @@ export default function ServicesPage() {
                 </label>
                 <input
                   type="email"
-                  className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-green-600 focus:outline-none focus:ring-1 focus:ring-green-600"
+                  className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-nyampih-primary-600 focus:outline-none focus:ring-1 focus:ring-nyampih-primary-600"
                   placeholder="Email Anda"
                 />
               </div>
@@ -493,7 +493,7 @@ export default function ServicesPage() {
                   Layanan yang Diminati *
                 </label>
                 <select
-                  className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 focus:border-green-600 focus:outline-none focus:ring-1 focus:ring-green-600"
+                  className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 focus:border-nyampih-primary-600 focus:outline-none focus:ring-1 focus:ring-nyampih-primary-600"
                   defaultValue=""
                 >
                   <option value="">Pilih layanan</option>
@@ -510,7 +510,7 @@ export default function ServicesPage() {
                 </label>
                 <input
                   type="text"
-                  className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-green-600 focus:outline-none focus:ring-1 focus:ring-green-600"
+                  className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-nyampih-primary-600 focus:outline-none focus:ring-1 focus:ring-nyampih-primary-600"
                   placeholder="Alamat Anda"
                 />
               </div>
@@ -521,7 +521,7 @@ export default function ServicesPage() {
                 </label>
                 <textarea
                   rows={4}
-                  className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-green-600 focus:outline-none focus:ring-1 focus:ring-green-600"
+                  className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-nyampih-primary-600 focus:outline-none focus:ring-1 focus:ring-nyampih-primary-600"
                   placeholder="Tulis pesan Anda di sini..."
                 />
               </div>
