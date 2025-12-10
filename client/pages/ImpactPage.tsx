@@ -196,10 +196,10 @@ export default function ImpactPage() {
               return (
                 <div
                   key={index}
-                  className="rounded-xl border-2 border-green-200 bg-white p-6"
+                  className="rounded-xl border-2 border-nyampih-primary-300 bg-white p-6"
                 >
-                  <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-green-100">
-                    <IconComponent className="h-8 w-8 text-green-600" />
+                  <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-nyampih-primary-100">
+                    <IconComponent className="h-8 w-8 text-nyampih-primary-500" />
                   </div>
                   <div className="mb-2 flex items-baseline gap-2">
                     <span className="text-3xl font-bold text-nyampih-primary-500">
