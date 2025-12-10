@@ -291,12 +291,12 @@ export default function ImpactPage() {
 
                 <p className="mb-4 text-gray-600">{partner.description}</p>
 
-                <div className="rounded-lg border border-green-200 p-3">
-                  <Award className="mb-2 h-6 w-6 text-green-600" />
+                <div className="rounded-lg border border-nyampih-primary-300 p-3">
+                  <Award className="mb-2 h-6 w-6 text-nyampih-primary-500" />
                   <p className="text-sm text-gray-700">
                     <span className="text-xs text-gray-600">Impact:</span>
                   </p>
-                  <p className="font-semibold text-green-600">
+                  <p className="font-semibold text-nyampih-primary-500">
                     {partner.impact}
                   </p>
                 </div>

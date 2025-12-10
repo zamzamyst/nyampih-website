@@ -140,7 +140,7 @@ export default function EducationPage() {
                 onClick={() => setActiveCategory(category)}
                 className={`inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition-colors ${
                   activeCategory === category
-                    ? "bg-green-600 text-white"
+                    ? "bg-nyampih-primary-500 text-white"
                     : "border border-gray-300 bg-white text-gray-700 hover:bg-gray-50"
                 }`}
               >

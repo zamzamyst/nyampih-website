@@ -306,7 +306,7 @@ export default function ServicesPage() {
                               <div
                                 className={`flex h-10 w-10 items-center justify-center rounded-full ${
                                   step.completed
-                                    ? "bg-green-600"
+                                    ? "bg-nyampih-primary-500"
                                     : "bg-white border border-gray-300"
                                 }`}
                               >
@@ -314,7 +314,7 @@ export default function ServicesPage() {
                                   className={`font-roboto font-medium ${
                                     step.completed
                                       ? "text-white"
-                                      : "text-green-700"
+                                      : "text-nyampih-primary-500"
                                   }`}
                                 >
                                   {step.completed ? "✓" : step.step}
@@ -353,14 +353,14 @@ export default function ServicesPage() {
                 key={plan.id}
                 className={`rounded-lg border-2 transition-all ${
                   plan.isPrimary
-                    ? "border-green-600 bg-white shadow-lg lg:-mt-4 lg:scale-105"
+                    ? "border-nyampih-primary-500 bg-white shadow-lg lg:-mt-4 lg:scale-105"
                     : "border-gray-200 bg-white"
                 }`}
               >
                 {/* Card Header */}
                 <div className="border-b border-gray-200 p-6">
                   {plan.badge && (
-                    <div className="mb-3 inline-flex items-center rounded-md bg-green-600 px-3 py-1">
+                    <div className="mb-3 inline-flex items-center rounded-md bg-nyampih-primary-500 px-3 py-1">
                       <span className="font-roboto text-xs font-medium text-white">
                         {plan.badge}
                       </span>
