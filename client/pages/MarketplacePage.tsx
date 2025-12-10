@@ -387,7 +387,7 @@ const ProductDetailModal = ({
                   {product.description}
                 </p>
                 <div className="mb-4">
-                  <p className="text-xl font-semibold text-green-600">
+                  <p className="text-xl font-semibold text-nyampih-primary-500">
                     Rp {product.price.toLocaleString("id-ID")}
                   </p>
                   {product.unit && (
@@ -576,7 +576,7 @@ export default function MarketplacePage() {
                   </p>
 
                   <div className="mb-4">
-                    <p className="text-2xl font-semibold text-green-600">
+                    <p className="text-2xl font-semibold text-nyampih-primary-500">
                       Rp {product.price.toLocaleString("id-ID")}
                     </p>
                     {product.unit && (
