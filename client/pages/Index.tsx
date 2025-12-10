@@ -149,7 +149,7 @@ export default function Index() {
             </div>
 
             {/* Right Side - Placeholder for image */}
-            <div className="hidden lg:block bg-gradient-to-br from-green-50 to-blue-50 rounded-lg h-96"></div>
+            <div className="hidden lg:block bg-gradient-to-br from-nyampih-primary-50 to-blue-50 rounded-lg h-96"></div>
           </div>
         </div>
       </section>
