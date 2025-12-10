@@ -29,7 +29,7 @@ export default function PartnershipPage() {
         "Dokumentasi kegiatan profesional",
         "Sertifikat apresiasi dan recognition",
       ],
-      bgColor: "#00A63E",
+      bgColor: "#00a9a9",
     },
     {
       id: 2,
