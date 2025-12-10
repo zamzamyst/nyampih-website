@@ -80,7 +80,7 @@ export default function PickupPage() {
       <Header />
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-b from-green-600 to-green-700 py-12 sm:py-16 lg:py-20">
+      <section className="bg-gradient-to-b from-nyampih-primary-500 to-nyampih-primary-600 py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center gap-4 text-center">
             <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white/20">
@@ -124,7 +124,7 @@ export default function PickupPage() {
             <h1 className="text-2xl sm:text-3xl font-light text-white">
               Jadwalkan Pickup Sampah
             </h1>
-            <p className="max-w-2xl text-base sm:text-lg text-green-50">
+            <p className="max-w-2xl text-base sm:text-lg text-white">
               Atur jadwal pengambilan sampah Anda dengan mudah dan cepat. Kami
               siap melayani Anda!
             </p>
@@ -152,14 +152,14 @@ export default function PickupPage() {
                       >
                         <path
                           d="M15.8332 17.5V15.8333C15.8332 14.9493 15.482 14.1014 14.8569 13.4763C14.2317 12.8512 13.3839 12.5 12.4998 12.5H7.49984C6.61578 12.5 5.76794 12.8512 5.14281 13.4763C4.51769 14.1014 4.1665 14.9493 4.1665 15.8333V17.5"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
                         <path
                           d="M9.99984 9.16667C11.8408 9.16667 13.3332 7.67428 13.3332 5.83333C13.3332 3.99238 11.8408 2.5 9.99984 2.5C8.15889 2.5 6.6665 3.99238 6.6665 5.83333C6.6665 7.67428 8.15889 9.16667 9.99984 9.16667Z"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -184,7 +184,7 @@ export default function PickupPage() {
                         onChange={handleInputChange}
                         placeholder="Masukkan nama lengkap"
                         required
-                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                       />
                       <p className="text-xs text-gray-500 mt-1">
                         Nama sesuai identitas untuk keperluan administrasi
@@ -201,7 +201,7 @@ export default function PickupPage() {
                         onChange={handleInputChange}
                         placeholder="08xxxxxxxxxx"
                         required
-                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                       />
                       <p className="text-xs text-gray-500 mt-1">
                         Nomor yang bisa dihubungi via WhatsApp
@@ -219,7 +219,7 @@ export default function PickupPage() {
                       value={formData.email}
                       onChange={handleInputChange}
                       placeholder="email@example.com"
-                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                     />
                     <p className="text-xs text-gray-500 mt-1">
                       Opsional: Untuk menerima konfirmasi dan notifikasi via
@@ -241,14 +241,14 @@ export default function PickupPage() {
                       >
                         <path
                           d="M16.6668 8.33268C16.6668 12.4935 12.051 16.8268 10.501 18.1652C10.3566 18.2738 10.1808 18.3325 10.0002 18.3325C9.8195 18.3325 9.64373 18.2738 9.49933 18.1652C7.94933 16.8268 3.3335 12.4935 3.3335 8.33268C3.3335 6.56457 4.03588 4.86888 5.28612 3.61864C6.53636 2.36839 8.23205 1.66602 10.0002 1.66602C11.7683 1.66602 13.464 2.36839 14.7142 3.61864C15.9645 4.86888 16.6668 6.56457 16.6668 8.33268Z"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
                         <path
                           d="M10 10.834C11.3807 10.834 12.5 9.7147 12.5 8.33398C12.5 6.95327 11.3807 5.83398 10 5.83398C8.61929 5.83398 7.5 6.95327 7.5 8.33398C7.5 9.7147 8.61929 10.834 10 10.834Z"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -272,7 +272,7 @@ export default function PickupPage() {
                       placeholder="Contoh: Jl. Merdeka No. 123, RT 05/RW 02, Kelurahan Sukamaju, Kecamatan Bandung Selatan"
                       rows={4}
                       required
-                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                     />
                     <p className="text-xs text-gray-500 mt-1">
                       Sertakan patokan atau detail lokasi agar tim kami mudah
@@ -294,35 +294,35 @@ export default function PickupPage() {
                       >
                         <path
                           d="M8.3335 9.16602V14.166"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
                         <path
                           d="M11.6665 9.16602V14.166"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
                         <path
                           d="M15.8332 5V16.6667C15.8332 17.1087 15.6576 17.5326 15.345 17.8452C15.0325 18.1577 14.6085 18.3333 14.1665 18.3333H5.83317C5.39114 18.3333 4.96722 18.1577 4.65466 17.8452C4.3421 17.5326 4.1665 17.1087 4.1665 16.6667V5"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
                         <path
                           d="M2.5 5H17.5"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
                         <path
                           d="M6.6665 4.99935V3.33268C6.6665 2.89065 6.8421 2.46673 7.15466 2.15417C7.46722 1.84161 7.89114 1.66602 8.33317 1.66602H11.6665C12.1085 1.66602 12.5325 1.84161 12.845 2.15417C13.1576 2.46673 13.3332 2.89065 13.3332 3.33268V4.99935"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -347,7 +347,7 @@ export default function PickupPage() {
                           type="checkbox"
                           checked={formData.wasteTypes.includes(type)}
                           onChange={() => handleWasteTypeChange(type)}
-                          className="w-4 h-4 rounded border-gray-300 text-green-600"
+                          className="w-4 h-4 rounded border-gray-300 text-nyampih-primary-500"
                         />
                         <span className="text-sm font-medium text-gray-900">
                           {type}
@@ -374,14 +374,14 @@ export default function PickupPage() {
                       >
                         <path
                           d="M10 5V10L13.3333 11.6667"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
                         />
                         <path
                           d="M9.99984 18.3327C14.6022 18.3327 18.3332 14.6017 18.3332 9.99935C18.3332 5.39698 14.6022 1.66602 9.99984 1.66602C5.39746 1.66602 1.6665 5.39698 1.6665 9.99935C1.6665 14.6017 5.39746 18.3327 9.99984 18.3327Z"
-                          stroke="#00A63E"
+                          stroke="#00a9a9"
                           strokeWidth="1.66667"
                           strokeLinecap="round"
                           strokeLinejoin="round"
@@ -424,7 +424,7 @@ export default function PickupPage() {
                           }))
                         }
                         required
-                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 focus:border-green-600 focus:outline-none"
+                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 focus:border-nyampih-primary-500 focus:outline-none"
                       >
                         <option value="">Pilih jam</option>
                         <option value="08:00-09:00">08:00 - 09:00</option>
@@ -449,7 +449,7 @@ export default function PickupPage() {
                       value={formData.weight}
                       onChange={handleInputChange}
                       placeholder="Contoh: 5"
-                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                     />
                     <p className="text-xs text-gray-500 mt-1">
                       Perkiraan berat total sampah dalam kilogram (kg)
@@ -466,7 +466,7 @@ export default function PickupPage() {
                       onChange={handleInputChange}
                       placeholder="Contoh: Sampah berada di depan rumah, atau Mohon hubungi sebelum datang"
                       rows={4}
-                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                     />
                     <p className="text-xs text-gray-500 mt-1">
                       Informasi penting seperti lokasi sampah, akses jalan, atau
@@ -477,7 +477,7 @@ export default function PickupPage() {
 
                 <button
                   type="submit"
-                  className="w-full flex items-center justify-center gap-2 rounded-md bg-green-600 px-6 py-3 text-white font-medium hover:bg-green-700 transition-colors"
+                  className="w-full flex items-center justify-center gap-2 rounded-md bg-nyampih-primary-500 px-6 py-3 text-white font-medium hover:bg-nyampih-primary-600 transition-colors"
                 >
                   <CheckCircle2 className="h-4 w-4" />
                   Konfirmasi Jadwal Pickup
@@ -502,16 +502,16 @@ export default function PickupPage() {
                     </p>
                   </div>
                   <div>
-                    <p className="text-xs text-green-700 font-medium">Waktu</p>
-                    <p className="text-base text-green-900">
+                    <p className="text-xs text-nyampih-primary-700 font-medium">Waktu</p>
+                    <p className="text-base text-nyampih-primary-900">
                       {formData.pickupTime || "-"}
                     </p>
                   </div>
                   <div>
-                    <p className="text-xs text-green-700 font-medium">
+                    <p className="text-xs text-nyampih-primary-700 font-medium">
                       Jenis Sampah
                     </p>
-                    <p className="text-base text-green-900">
+                    <p className="text-base text-nyampih-primary-900">
                       {formData.wasteTypes.length > 0
                         ? formData.wasteTypes.join(", ")
                         : "-"}
@@ -527,7 +527,7 @@ export default function PickupPage() {
                 </h3>
                 <div className="space-y-4">
                   <div className="flex gap-3">
-                    <Phone className="h-4 w-4 text-green-600 flex-shrink-0 mt-1" />
+                    <Phone className="h-4 w-4 text-nyampih-primary-500 flex-shrink-0 mt-1" />
                     <div>
                       <p className="text-xs text-gray-500">Telepon</p>
                       <p className="text-sm font-medium text-gray-900">
@@ -536,7 +536,7 @@ export default function PickupPage() {
                     </div>
                   </div>
                   <div className="flex gap-3">
-                    <MapPin className="h-4 w-4 text-green-600 flex-shrink-0 mt-1" />
+                    <MapPin className="h-4 w-4 text-nyampih-primary-500 flex-shrink-0 mt-1" />
                     <div>
                       <p className="text-xs text-gray-500">Email</p>
                       <p className="text-sm font-medium text-gray-900">
@@ -578,8 +578,8 @@ export default function PickupPage() {
                   key={index}
                   className="rounded-lg border border-gray-200 bg-white p-6"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-green-50 mb-4">
-                    <Icon className="h-6 w-6 text-green-600" />
+                  <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-nyampih-primary-50 mb-4">
+                    <Icon className="h-6 w-6 text-nyampih-primary-500" />
                   </div>
                   <h3 className="text-lg font-light text-gray-900 mb-2">
                     {benefit.title}
