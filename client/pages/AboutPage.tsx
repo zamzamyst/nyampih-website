@@ -118,7 +118,7 @@ export default function AboutPage() {
           <div className="flex flex-col items-center text-center space-y-6">
             {/* Badge */}
             <div className="inline-flex items-center rounded-lg border border-green-600 bg-white px-3 py-1">
-              <span className="font-roboto text-xs sm:text-sm font-medium text-green-600">
+              <span className="font-roboto text-xs sm:text-sm font-medium text-nyampih-primary-500">
                 Tentang NYAMPIH
               </span>
             </div>
@@ -143,8 +143,8 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
             {/* Vision Card */}
-            <div className="rounded-xl border-2 border-green-200 bg-white p-6 sm:p-8 space-y-6">
-              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-green-600">
+            <div className="rounded-xl border-2 border-nyampih-primary-200 bg-white p-6 sm:p-8 space-y-6">
+              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-nyampih-primary-500">
                 <svg
                   width="24"
                   height="24"
@@ -298,7 +298,7 @@ export default function AboutPage() {
                 <h3 className="text-lg font-normal text-gray-900 mb-2">
                   {member.name}
                 </h3>
-                <p className="text-sm font-normal text-green-600 mb-3">
+                <p className="text-sm font-normal text-nyampih-primary-500 mb-3">
                   {member.role}
                 </p>
                 <p className="text-xs text-gray-600">{member.background}</p>
@@ -367,7 +367,7 @@ export default function AboutPage() {
                   )}
                 </div>
                 <div className="pt-2 pb-8">
-                  <p className="text-lg font-normal text-green-600 mb-2">
+                  <p className="text-lg font-normal text-nyampih-primary-500 mb-2">
                     {item.year}
                   </p>
                   <p className="text-base text-gray-700">{item.description}</p>
@@ -406,14 +406,14 @@ export default function AboutPage() {
                 >
                   <path
                     d="M21.3332 4C20.6259 4 19.9476 4.28095 19.4476 4.78105C18.9475 5.28115 18.6665 5.95942 18.6665 6.66667V14.6667C18.6665 15.3739 18.9475 16.0522 19.4476 16.5523C19.9476 17.0524 20.6259 17.3333 21.3332 17.3333C21.6868 17.3333 22.0259 17.4738 22.276 17.7239C22.526 17.9739 22.6665 18.313 22.6665 18.6667V20C22.6665 20.7072 22.3856 21.3855 21.8855 21.8856C21.3854 22.3857 20.7071 22.6667 19.9998 22.6667C19.6462 22.6667 19.3071 22.8071 19.057 23.0572C18.807 23.3072 18.6665 23.6464 18.6665 24V26.6667C18.6665 27.0203 18.807 27.3594 19.057 27.6095C19.3071 27.8595 19.6462 28 19.9998 28C22.1216 28 24.1564 27.1571 25.6567 25.6569C27.157 24.1566 27.9998 22.1217 27.9998 20V6.66667C27.9998 5.95942 27.7189 5.28115 27.2188 4.78105C26.7187 4.28095 26.0404 4 25.3332 4H21.3332Z"
-                    stroke="#00A63E"
+                    stroke="#00a9a9"
                     strokeWidth="2.66667"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
                   <path
                     d="M6.66667 4C5.95942 4 5.28115 4.28095 4.78105 4.78105C4.28095 5.28115 4 5.95942 4 6.66667V14.6667C4 15.3739 4.28095 16.0522 4.78105 16.5523C5.28115 17.0524 5.95942 17.3333 6.66667 17.3333C7.02029 17.3333 7.35943 17.4738 7.60948 17.7239C7.85952 17.9739 8 18.313 8 18.6667V20C8 20.7072 7.71905 21.3855 7.21895 21.8856C6.71885 22.3857 6.04058 22.6667 5.33333 22.6667C4.97971 22.6667 4.64057 22.8071 4.39052 23.0572C4.14048 23.3072 4 23.6464 4 24V26.6667C4 27.0203 4.14048 27.3594 4.39052 27.6095C4.64057 27.8595 4.97971 28 5.33333 28C7.45507 28 9.4899 27.1571 10.9902 25.6569C12.4905 24.1566 13.3333 22.1217 13.3333 20V6.66667C13.3333 5.95942 13.0524 5.28115 12.5523 4.78105C12.0522 4.28095 11.3739 4 10.6667 4H6.66667Z"
-                    stroke="#00A63E"
+                    stroke="#00a9a9"
                     strokeWidth="2.66667"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -439,18 +439,18 @@ export default function AboutPage() {
                     >
                       <path
                         d="M7.73838 6.44495L8.49588 10.7079C8.50436 10.7581 8.49732 10.8097 8.47569 10.8558C8.45406 10.9019 8.41887 10.9403 8.37484 10.9658C8.33081 10.9914 8.28002 11.0029 8.22928 10.9988C8.17853 10.9947 8.13025 10.9752 8.09088 10.9429L6.30088 9.59945C6.21446 9.53489 6.10949 9.50001 6.00163 9.50001C5.89376 9.50001 5.78879 9.53489 5.70238 9.59945L3.90938 10.9424C3.87004 10.9747 3.82181 10.9941 3.77112 10.9982C3.72044 11.0023 3.66971 10.9909 3.62571 10.9654C3.5817 10.9399 3.54651 10.9016 3.52484 10.8556C3.50316 10.8096 3.49602 10.7581 3.50438 10.7079L4.26138 6.44495"
-                        stroke="#008236"
+                        stroke="#00a9a9"
                         strokeLinecap="round"
                         strokeLinejoin="round"
                       />
                       <path
                         d="M6 7C7.65685 7 9 5.65685 9 4C9 2.34315 7.65685 1 6 1C4.34315 1 3 2.34315 3 4C3 5.65685 4.34315 7 6 7Z"
-                        stroke="#008236"
+                        stroke="#00a9a9"
                         strokeLinecap="round"
                         strokeLinejoin="round"
                       />
                     </svg>
-                    <span className="text-xs font-medium text-green-600">
+                    <span className="text-xs font-medium text-nyampih-primary-500">
                       {testimonial.highlight}
                     </span>
                   </div>
