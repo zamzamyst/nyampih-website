@@ -295,7 +295,7 @@ export default function GalleryPage() {
                     Kategori
                   </p>
                   <div className="mt-2">
-                    <span className="inline-block rounded-full border border-green-200 bg-green-50 px-3 py-1 text-xs font-medium text-green-700">
+                    <span className="inline-block rounded-full border border-nyampih-primary-200 bg-nyampih-primary-50 px-3 py-1 text-xs font-medium text-nyampih-primary-700">
                       {selectedItem.category}
                     </span>
                   </div>

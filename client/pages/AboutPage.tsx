@@ -117,7 +117,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="flex flex-col items-center text-center space-y-6">
             {/* Badge */}
-            <div className="inline-flex items-center rounded-lg border border-green-600 bg-white px-3 py-1">
+            <div className="inline-flex items-center rounded-lg border border-nyampih-primary-600 bg-white px-3 py-1">
               <span className="font-roboto text-xs sm:text-sm font-medium text-nyampih-primary-500">
                 Tentang NYAMPIH
               </span>
@@ -324,7 +324,7 @@ export default function AboutPage() {
             {timeline.map((item, idx) => (
               <div key={idx} className="flex gap-4 mb-8 last:mb-0">
                 <div className="flex flex-col items-center">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-green-600">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-nyampih-primary-600">
                     <svg
                       width="24"
                       height="24"
@@ -429,7 +429,7 @@ export default function AboutPage() {
                   <p className="text-sm text-gray-600 mb-4">
                     {testimonial.location}
                   </p>
-                  <div className="inline-flex items-center gap-2 rounded-lg border border-green-600 bg-white px-3 py-1">
+                  <div className="inline-flex items-center gap-2 rounded-lg border border-nyampih-primary-600 bg-white px-3 py-1">
                     <svg
                       width="12"
                       height="12"
