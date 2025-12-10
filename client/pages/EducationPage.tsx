@@ -26,7 +26,7 @@ const articles: Article[] = [
     readTime: "5 menit",
     author: "Tim NYAMPIH",
     date: "10 Maret 2024",
-    categoryColor: "bg-green-50 border-green-200 text-green-700",
+    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
   },
   {
     id: 2,
@@ -100,7 +100,7 @@ export default function EducationPage() {
       {/* Hero Section */}
       <div className="border-b border-gray-200 bg-white px-4 py-12 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl text-center">
-          <div className="mb-4 inline-block rounded-full border border-green-200 bg-green-50 px-4 py-2">
+          <div className="mb-4 inline-block rounded-full border border-nyampih-primary-200 bg-nyampih-primary-50 px-4 py-2">
             <span className="text-sm font-medium text-nyampih-primary-500">
               Edukasi & Artikel
             </span>
@@ -127,7 +127,7 @@ export default function EducationPage() {
                 placeholder="Cari artikel..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full rounded-lg border-2 border-gray-300 bg-white py-3 pl-12 pr-4 text-gray-900 placeholder-gray-500 focus:border-green-600 focus:outline-none"
+                className="w-full rounded-lg border-2 border-gray-300 bg-white py-3 pl-12 pr-4 text-gray-900 placeholder-gray-500 focus:border-nyampih-primary-600 focus:outline-none"
               />
             </div>
           </div>
@@ -271,7 +271,7 @@ export default function EducationPage() {
                     {/* Read More Button */}
                     <Link
                       to={`/edukasi/${article.id}`}
-                      className="mt-4 inline-flex items-center gap-2 text-green-600 hover:text-green-700 transition-colors"
+                      className="mt-4 inline-flex items-center gap-2 text-nyampih-primary-600 hover:text-nyampih-primary-700 transition-colors"
                     >
                       <span className="font-medium">Baca Selengkapnya</span>
                       <ArrowRight className="h-4 w-4" />
