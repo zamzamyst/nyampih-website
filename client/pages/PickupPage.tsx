@@ -502,7 +502,9 @@ export default function PickupPage() {
                     </p>
                   </div>
                   <div>
-                    <p className="text-xs text-nyampih-primary-700 font-medium">Waktu</p>
+                    <p className="text-xs text-nyampih-primary-700 font-medium">
+                      Waktu
+                    </p>
                     <p className="text-base text-nyampih-primary-900">
                       {formData.pickupTime || "-"}
                     </p>

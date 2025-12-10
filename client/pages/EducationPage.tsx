@@ -26,7 +26,8 @@ const articles: Article[] = [
     readTime: "5 menit",
     author: "Tim NYAMPIH",
     date: "10 Maret 2024",
-    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
+    categoryColor:
+      "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
   },
   {
     id: 2,

@@ -27,7 +27,8 @@ const articles: Article[] = [
     readTime: "5 menit",
     author: "Tim NYAMPIH",
     date: "10 Maret 2024",
-    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
+    categoryColor:
+      "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
     content: (
       <div>
         <h2 className="text-2xl font-semibold text-gray-900 mb-4">

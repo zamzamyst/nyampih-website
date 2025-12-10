@@ -34,7 +34,8 @@ const products: Product[] = [
     price: 25000,
     unit: "per kg",
     status: "Tersedia",
-    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
+    categoryColor:
+      "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
   },
   {
     id: 2,
@@ -74,7 +75,8 @@ const products: Product[] = [
     price: 55000,
     unit: "per liter",
     status: "Tersedia",
-    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
+    categoryColor:
+      "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
   },
   {
     id: 6,
@@ -548,8 +550,8 @@ export default function MarketplacePage() {
                     <span
                       className={`inline-block rounded-full px-3 py-1 text-xs font-medium ${
                         product.status === "Tersedia"
-                      ? "bg-nyampih-primary-500 text-white"
-                      : "bg-yellow-500 text-white"
+                          ? "bg-nyampih-primary-500 text-white"
+                          : "bg-yellow-500 text-white"
                       }`}
                     >
                       {product.status}
