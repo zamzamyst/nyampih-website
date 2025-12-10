@@ -420,7 +420,7 @@ export default function ArticleDetailPage() {
         <div className="mx-auto max-w-3xl">
           <Link
             to="/edukasi"
-            className="inline-flex items-center gap-2 text-green-600 hover:text-green-700 font-medium transition-colors"
+            className="inline-flex items-center gap-2 text-nyampih-primary-600 hover:text-nyampih-primary-700 font-medium transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
             Kembali ke Edukasi
