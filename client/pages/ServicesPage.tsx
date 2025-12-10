@@ -186,7 +186,7 @@ export default function ServicesPage() {
       <section className="w-full bg-white">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="flex flex-col items-center gap-6 text-center">
-            <div className="inline-flex items-center justify-center rounded-md border border-green-600 px-3 py-1">
+            <div className="inline-flex items-center justify-center rounded-md border border-nyampih-primary-600 px-3 py-1">
               <span className="text-xs font-medium text-nyampih-primary-500">
                 Layanan Kami
               </span>
@@ -237,7 +237,7 @@ export default function ServicesPage() {
                   {/* Card Header */}
                   <div className="border-b border-gray-200 p-6">
                     <div className="flex flex-col gap-4">
-                      <div className="flex h-16 w-16 items-center justify-center rounded-lg bg-green-600">
+                      <div className="flex h-16 w-16 items-center justify-center rounded-lg bg-nyampih-primary-600">
                         <span className="text-2xl">{service.icon}</span>
                       </div>
                       <div>
@@ -427,7 +427,7 @@ export default function ServicesPage() {
                     }
                     className={`rounded-md px-4 py-2 font-roboto text-sm font-medium transition-colors ${
                       plan.isPrimary
-                        ? "bg-green-600 text-white hover:bg-green-700"
+                        ? "bg-nyampih-primary-600 text-white hover:bg-nyampih-primary-700"
                         : "bg-gray-900 text-white hover:bg-gray-800"
                     }`}
                   >
@@ -461,7 +461,7 @@ export default function ServicesPage() {
                   </label>
                   <input
                     type="text"
-                    className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-green-600 focus:outline-none focus:ring-1 focus:ring-green-600"
+                    className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-nyampih-primary-600 focus:outline-none focus:ring-1 focus:ring-nyampih-primary-600"
                     placeholder="Nama lengkap Anda"
                   />
                 </div>
@@ -471,7 +471,7 @@ export default function ServicesPage() {
                   </label>
                   <input
                     type="tel"
-                    className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-green-600 focus:outline-none focus:ring-1 focus:ring-green-600"
+                    className="font-roboto mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm text-gray-900 placeholder-gray-500 focus:border-nyampih-primary-600 focus:outline-none focus:ring-1 focus:ring-nyampih-primary-600"
                     placeholder="Nomor telepon"
                   />
                 </div>
@@ -529,7 +529,7 @@ export default function ServicesPage() {
               <div className="flex flex-col gap-3 sm:flex-row">
                 <button
                   type="submit"
-                  className="flex items-center justify-center gap-2 rounded-md bg-green-600 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-green-700 transition-colors"
+                  className="flex items-center justify-center gap-2 rounded-md bg-nyampih-primary-600 px-4 py-2 font-roboto text-sm font-medium text-white hover:bg-nyampih-primary-700 transition-colors"
                 >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                     <path
@@ -565,7 +565,7 @@ export default function ServicesPage() {
                 </button>
                 <button
                   type="button"
-                  className="flex items-center justify-center gap-2 rounded-md border-2 border-green-600 px-4 py-2 font-roboto text-sm font-medium text-green-700 hover:bg-green-50 transition-colors"
+                  className="flex items-center justify-center gap-2 rounded-md border-2 border-nyampih-primary-600 px-4 py-2 font-roboto text-sm font-medium text-nyampih-primary-700 hover:bg-nyampih-primary-50 transition-colors"
                 >
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                     <g clipPath="url(#clip0)">

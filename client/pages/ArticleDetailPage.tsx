@@ -27,7 +27,7 @@ const articles: Article[] = [
     readTime: "5 menit",
     author: "Tim NYAMPIH",
     date: "10 Maret 2024",
-    categoryColor: "bg-green-50 border-green-200 text-green-700",
+    categoryColor: "bg-nyampih-primary-50 border-nyampih-primary-200 text-nyampih-primary-700",
     content: (
       <div>
         <h2 className="text-2xl font-semibold text-gray-900 mb-4">
@@ -395,7 +395,7 @@ export default function ArticleDetailPage() {
             </p>
             <Link
               to="/edukasi"
-              className="inline-flex items-center gap-2 text-green-600 hover:text-green-700 font-medium"
+              className="inline-flex items-center gap-2 text-nyampih-primary-600 hover:text-nyampih-primary-700 font-medium"
             >
               <ArrowLeft className="h-4 w-4" />
               Kembali ke Edukasi
