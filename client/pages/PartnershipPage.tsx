@@ -146,7 +146,7 @@ export default function PartnershipPage() {
       <div className="bg-gradient-to-b from-green-50 to-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl text-center">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-green-500 px-4 py-2">
-            <span className="text-sm font-medium text-green-600">
+            <span className="text-sm font-medium text-nyampih-primary-500">
               Partnership & CSR
             </span>
           </div>

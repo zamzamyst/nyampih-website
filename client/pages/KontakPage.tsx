@@ -184,7 +184,7 @@ export default function KontakPage() {
                         value={formData.fullName}
                         onChange={handleInputChange}
                         required
-                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                       />
                     </div>
                     <div>
@@ -197,7 +197,7 @@ export default function KontakPage() {
                         value={formData.phone}
                         onChange={handleInputChange}
                         required
-                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                        className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                       />
                     </div>
                   </div>
@@ -212,7 +212,7 @@ export default function KontakPage() {
                       value={formData.email}
                       onChange={handleInputChange}
                       required
-                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                     />
                   </div>
 
@@ -226,7 +226,7 @@ export default function KontakPage() {
                       value={formData.subject}
                       onChange={handleInputChange}
                       placeholder="Apa yang ingin Anda tanyakan?"
-                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                     />
                   </div>
 
@@ -241,7 +241,7 @@ export default function KontakPage() {
                       required
                       rows={6}
                       placeholder="Tulis pesan Anda di sini..."
-                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-green-600 focus:outline-none"
+                      className="w-full rounded-md border border-gray-300 px-4 py-2 text-gray-900 placeholder-gray-400 focus:border-nyampih-primary-500 focus:outline-none"
                     />
                   </div>
 
